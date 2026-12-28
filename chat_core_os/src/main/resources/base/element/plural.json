@@ -1,0 +1,11 @@
+{
+  "plural": [
+    {
+      "name": "os_member_count",
+      "value": [
+        { "quantity": "one", "value": "%d Member" },
+        { "quantity": "other", "value": "%d Members" }
+      ]
+    }
+  ]
+}

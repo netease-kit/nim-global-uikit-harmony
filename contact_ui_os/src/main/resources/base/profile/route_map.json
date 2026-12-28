@@ -1,0 +1,104 @@
+{
+  "routerMap": [
+    {
+      "name": "OsContactInfo",
+      "pageSourceFile": "src/main/ets/pages/ContactPages.ets",
+      "buildFunction": "ContactInfoBuilder"
+    },
+    {
+      "name": "OsAddFriend",
+      "pageSourceFile": "src/main/ets/pages/ContactPages.ets",
+      "buildFunction": "AddFriendBuilder"
+    },
+    {
+      "name": "OsNewContacts",
+      "pageSourceFile": "src/main/ets/pages/ContactPages.ets",
+      "buildFunction": "NewContactsBuilder"
+    },
+    {
+      "name": "OsBlockList",
+      "pageSourceFile": "src/main/ets/pages/ContactPages.ets",
+      "buildFunction": "BlockListBuilder"
+    },
+    {
+      "name": "OsMineInfo",
+      "pageSourceFile": "src/main/ets/pages/ContactPages.ets",
+      "buildFunction": "MineInfoBuilder"
+    },
+    {
+      "name": "OsEditUser",
+      "pageSourceFile": "src/main/ets/pages/ContactPages.ets",
+      "buildFunction": "EditUserBuilder"
+    },
+    {
+      "name": "OsMyGroups",
+      "pageSourceFile": "src/main/ets/pages/TeamPages.ets",
+      "buildFunction": "MyGroupsBuilder"
+    },
+    {
+      "name": "OsCreateGroup",
+      "pageSourceFile": "src/main/ets/pages/TeamPages.ets",
+      "buildFunction": "CreateGroupBuilder"
+    },
+    {
+      "name": "OsGroupInfo",
+      "pageSourceFile": "src/main/ets/pages/TeamPages.ets",
+      "buildFunction": "GroupInfoBuilder"
+    },
+    {
+      "name": "OsGroupMembers",
+      "pageSourceFile": "src/main/ets/pages/TeamPages.ets",
+      "buildFunction": "GroupMembersBuilder"
+    },
+    {
+      "name": "OsGroupEdit",
+      "pageSourceFile": "src/main/ets/pages/TeamPages.ets",
+      "buildFunction": "GroupEditBuilder"
+    },
+    {
+      "name": "OsGroupManagers",
+      "pageSourceFile": "src/main/ets/pages/TeamPages.ets",
+      "buildFunction": "GroupManagersBuilder"
+    },
+    {
+      "name": "OsGroupPermissions",
+      "pageSourceFile": "src/main/ets/pages/TeamPages.ets",
+      "buildFunction": "GroupPermissionsBuilder"
+    },
+    {
+      "name": "OsGroupTransfer",
+      "pageSourceFile": "src/main/ets/pages/TeamPages.ets",
+      "buildFunction": "GroupTransferBuilder"
+    },
+    {
+      "name": "OsGroupMember",
+      "pageSourceFile": "src/main/ets/pages/TeamPages.ets",
+      "buildFunction": "GroupMemberBuilder"
+    },
+    {
+      "name": "OsSearchGroup",
+      "pageSourceFile": "src/main/ets/pages/TeamPages.ets",
+      "buildFunction": "SearchGroupBuilder"
+    },
+    {
+      "name": "OsGroupProfile",
+      "pageSourceFile": "src/main/ets/pages/TeamPages.ets",
+      "buildFunction": "GroupProfileBuilder"
+    },
+    {
+      "name": "OsGroupAnnouncement",
+      "pageSourceFile": "src/main/ets/pages/TeamPages.ets",
+      "buildFunction": "GroupAnnouncementBuilder"
+    },
+    {
+      "name": "OsCreateDiscussion",
+      "pageSourceFile": "src/main/ets/pages/TeamPages.ets",
+      "buildFunction": "CreateDiscussionBuilder"
+    },
+    {
+      "name": "OsBlockSelect",
+      "pageSourceFile": "src/main/ets/pages/ContactPages.ets",
+      "buildFunction": "BlockSelectBuilder"
+    }
+  ]
+}

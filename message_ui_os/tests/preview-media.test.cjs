@@ -1,0 +1,23 @@
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict')
+const ts=require('/Applications/DevEco-Studio.app/Contents/sdk/default/openharmony/ets/build-tools/ets-loader/node_modules/typescript/lib/typescript.js')
+const file=path.join(__dirname,'../src/main/ets/view/PreviewMedia.ets')
+const context={exports:{}}
+vm.runInNewContext(ts.transpileModule(fs.readFileSync(file,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2020}}).outputText,context)
+const {previewMedia}=context.exports
+const model=(id,type=1,time=1,children=[])=>({message:{messageClientId:id,messageType:type,createTime:time},mergeMessages:children})
+const original=model('photo',1,2),other=model('other',3,1),text=model('text',0),inner=model('photo',1,2),nestedPhoto=model('nested-photo'),nestedVideo=model('nested-video',3,3)
+const gallery=[original,other,text]
+let items=previewMedia(gallery,[],'photo')
+assert.deepEqual(Array.from(items,x=>x.message.messageClientId),['other','photo'])
+assert.equal(items[1],original);assert.equal(gallery[0],original,'normal gallery must not sort the input array in place')
+items=previewMedia(gallery,[other,original],'photo',[inner,text])
+assert.equal(items.length,1,'merge preview must not include other conversation gallery entries')
+assert.equal(items[0],inner,'same SDK client ID must resolve to the embedded model in its own context')
+const nested=model('nested',100,1,[nestedVideo,nestedPhoto])
+items=previewMedia(gallery,gallery,'nested-photo',nested.mergeMessages)
+assert.deepEqual(Array.from(items,x=>x.message.messageClientId),['nested-photo','nested-video'])
+assert.equal(items[0],nestedPhoto)
+assert.equal(previewMedia(gallery,gallery,'nested-photo',[text,nested]).length,0,'an outer merge must not silently select a deeper gallery')
+assert.equal(previewMedia(gallery,gallery,'missing',[inner]).length,0,'missing merged item must not leak into the normal gallery')
+assert.equal(previewMedia(gallery,gallery,'photo',[]).length,0,'unavailable merge context is an empty state')
+console.log('PASS: normal and embedded galleries preserve identity, time order, nested context and missing-content boundaries')

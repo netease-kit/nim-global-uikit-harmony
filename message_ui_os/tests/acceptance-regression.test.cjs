@@ -1,0 +1,58 @@
+const test = require('node:test')
+const assert = require('node:assert/strict')
+const { harness, message } = require('./state-harness.cjs')
+test('an active block revokes chat sending and prevents a fresh chat or forward target', async () => {
+  const { state, sdk, calls, setBlocked, MessageModel } = harness()
+  const session = state.session('p2p:peer'); await state.openChat(session)
+  assert.equal(session.inputAllowed, true)
+  setBlocked(['peer']); sdk.userService.emit('onBlockListAdded', { accountId: 'peer' })
+  assert.equal(session.inputAllowed, false)
+  assert.equal(session.isFriend, false)
+  assert.equal(await state.startChat('peer', true), '')
+  assert.equal(await state.forwardMessages(session, [new MessageModel(message())], 'p2p:peer', 'normal', ''), false)
+  assert.equal(calls.some(call => call[0] === 'send'), false)
+  setBlocked([]); sdk.userService.emit('onBlockListRemoved', 'peer')
+  await new Promise(resolve => setImmediate(resolve))
+  assert.equal(session.inputAllowed, true)
+})
+test('unread boundary is frozen before read marking and can load the first unseen message', async () => {
+  const { state, sdk, calls } = harness(); const session = state.session('p2p:peer')
+  sdk.messageService.getMessageListEx = async option => {
+    calls.push(['history', option.beginTime ?? 0])
+    return { messages: [message({ messageClientId: option.beginTime ? 'first-unread' : 'latest', createTime: option.beginTime ? 101 : 200 })], hasMore: false }
+  }
+  state.setVisible(session, true)
+  await state.openChat(session)
+  assert.equal(session.unreadCount, 3)
+  assert.equal(session.lastReadTime, 100)
+  await new Promise(resolve => setImmediate(resolve))
+  assert.equal(calls.some(call => call[0] === 'clearUnread'), true)
+  assert.equal(calls.findIndex(call => call[0] === 'readTime') < calls.findIndex(call => call[0] === 'clearUnread'), true)
+  await state.locateUnread(session)
+  assert.equal(session.anchorId, 'first-unread')
+  assert.equal(session.unreadCount, 0)
+})
+test('video hydration derives a cover without downloading the original attachment', async () => {
+  const { state, sdk, calls } = harness(); const session = state.session('p2p:peer')
+  sdk.messageService.getMessageListEx = async () => ({ messages: [message({ messageType: 3, attachment: { url: 'https://video', duration: 1000 } })], hasMore: false })
+  await state.openChat(session)
+  assert.equal(session.messages[0].videoCoverUri, 'https://video?cover')
+  assert.equal(calls.some(call => call[0] === 'cover'), true)
+})
+test('102 cannot forward as a new 102 message but may remain inside the legacy 101 history payload', async () => {
+  const { state, calls, MessageModel } = harness(); const session = state.session('p2p:peer'); await state.openChat(session)
+  const line = new MessageModel(message({ messageType: 100, attachment: { raw: JSON.stringify({ type: 102, data: { title: 'Title', body: 'Body' } }) } }))
+  assert.equal(await state.forwardMessages(session, [line], 'p2p:peer', 'normal', ''), false)
+  assert.equal(calls.some(call => call[0] === 'send'), false)
+})
+test('custom extension formats sends and parses custom receives while preserving built-in protocols', async () => {
+  const { state, sdk, MessageModel, CustomMessageExtension } = harness(); const session = state.session('p2p:peer'); await state.openChat(session)
+  CustomMessageExtension.formatter = { formatSend: input => JSON.stringify({ type: 201, input }), parseReceived: model => JSON.parse(model.attachment.raw).input, summary: () => 'Summary' }
+  assert.equal(await state.sendCustom(session, 'customer'), true)
+  const received = new MessageModel(message({ messageType: 100, attachment: { raw: '{"type":201,"input":"received"}' } }))
+  assert.equal(received.customContent, 'received')
+  assert.equal(received.customSummary, 'Summary')
+  CustomMessageExtension.formatter.formatSend = () => '{"type":102,"data":{"title":"x","body":"y"}}'
+  assert.equal(await state.sendCustom(session, 'blocked'), false)
+  assert.equal(new MessageModel(message({ messageType: 100, attachment: { raw: '{"type":101,"data":{}}' } })).customContent, undefined)
+})

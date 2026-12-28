@@ -1,0 +1,1888 @@
+{
+  "string": [
+    {
+      "name": "os_app_name",
+      "value": "CommsEase"
+    },
+    {
+      "name": "os_chats",
+      "value": "会话"
+    },
+    {
+      "name": "os_contacts",
+      "value": "通讯录"
+    },
+    {
+      "name": "os_settings",
+      "value": "设置"
+    },
+    {
+      "name": "os_appearance",
+      "value": "外观"
+    },
+    {
+      "name": "os_light",
+      "value": "浅色"
+    },
+    {
+      "name": "os_dark",
+      "value": "深色"
+    },
+    {
+      "name": "os_language",
+      "value": "语言"
+    },
+    {
+      "name": "os_language_english",
+      "value": "English"
+    },
+    {
+      "name": "os_language_arabic",
+      "value": "العربية"
+    },
+    {
+      "name": "os_language_chinese",
+      "value": "简体中文"
+    },
+    {
+      "name": "os_all",
+      "value": "全部"
+    },
+    {
+      "name": "os_unread",
+      "value": "未读"
+    },
+    {
+      "name": "os_groups",
+      "value": "群聊"
+    },
+    {
+      "name": "os_new_chat",
+      "value": "新建会话"
+    },
+    {
+      "name": "os_new_contacts",
+      "value": "验证消息"
+    },
+    {
+      "name": "os_friend_requests",
+      "value": "验证消息"
+    },
+    {
+      "name": "os_verify_tab_friend",
+      "value": "好友"
+    },
+    {
+      "name": "os_verify_tab_group",
+      "value": "群组"
+    },
+    {
+      "name": "os_team_verify_empty",
+      "value": "暂无入群验证消息"
+    },
+    {
+      "name": "os_team_verify_application",
+      "value": "申请加入"
+    },
+    {
+      "name": "os_team_verify_invitation",
+      "value": "邀请加入"
+    },
+    {
+      "name": "os_team_verify_accept_application",
+      "value": "同意了入群申请"
+    },
+    {
+      "name": "os_team_verify_reject_application",
+      "value": "拒绝了入群申请"
+    },
+    {
+      "name": "os_team_verify_accept_invitation",
+      "value": "同意了入群邀请"
+    },
+    {
+      "name": "os_team_verify_reject_invitation",
+      "value": "拒绝了入群邀请"
+    },
+    {
+      "name": "os_friend_requests_count",
+      "value": "验证消息 (%s)"
+    },
+    {
+      "name": "os_group_requests",
+      "value": "群验证"
+    },
+    {
+      "name": "os_search",
+      "value": "搜索"
+    },
+    {
+      "name": "os_search_contacts",
+      "value": "搜索联系人"
+    },
+    {
+      "name": "os_search_messages",
+      "value": "搜索消息"
+    },
+    {
+      "name": "os_cancel",
+      "value": "取消"
+    },
+    {
+      "name": "os_save",
+      "value": "保存"
+    },
+    {
+      "name": "os_done",
+      "value": "完成"
+    },
+    {
+      "name": "os_clear_input",
+      "value": "清空输入"
+    },
+    {
+      "name": "os_copy",
+      "value": "复制"
+    },
+    {
+      "name": "os_delete",
+      "value": "删除"
+    },
+    {
+      "name": "os_retry",
+      "value": "重试"
+    },
+    {
+      "name": "os_empty_chats",
+      "value": "暂无会话"
+    },
+    {
+      "name": "os_empty_contacts",
+      "value": "暂无联系人"
+    },
+    {
+      "name": "os_add_friend",
+      "value": "添加好友"
+    },
+    {
+      "name": "os_notifications",
+      "value": "通知"
+    },
+    {
+      "name": "os_about",
+      "value": "关于 CommsEase"
+    },
+    {
+      "name": "os_log_out",
+      "value": "退出登录"
+    },
+    {
+      "name": "os_chat_title",
+      "value": "会话"
+    },
+    {
+      "name": "os_group_entry",
+      "value": "群聊"
+    },
+    {
+      "name": "os_loading",
+      "value": "加载中…"
+    },
+    {
+      "name": "os_load_failed",
+      "value": "加载失败，请重试"
+    },
+    {
+      "name": "os_pin",
+      "value": "置顶"
+    },
+    {
+      "name": "os_unpin",
+      "value": "取消置顶"
+    },
+    {
+      "name": "os_mute",
+      "value": "消息免打扰"
+    },
+    {
+      "name": "os_unmute",
+      "value": "取消免打扰"
+    },
+    {
+      "name": "os_new_group",
+      "value": "新建群聊"
+    },
+    {
+      "name": "os_back",
+      "value": "返回"
+    },
+    {
+      "name": "os_message",
+      "value": "消息"
+    },
+    {
+      "name": "os_audio_call",
+      "value": "语音"
+    },
+    {
+      "name": "os_video_call",
+      "value": "视频"
+    },
+    {
+      "name": "os_shared_content",
+      "value": "共享内容"
+    },
+    {
+      "name": "os_media",
+      "value": "媒体"
+    },
+    {
+      "name": "os_documents",
+      "value": "文件"
+    },
+    {
+      "name": "os_welcome",
+      "value": "欢迎使用 CommsEase"
+    },
+    {
+      "name": "os_welcome_subtitle",
+      "value": "让沟通更简单"
+    },
+    {
+      "name": "os_get_started",
+      "value": "开始使用"
+    },
+    {
+      "name": "os_register_login",
+      "value": "注册或登录"
+    },
+    {
+      "name": "os_account",
+      "value": "账号"
+    },
+    {
+      "name": "os_password",
+      "value": "密码"
+    },
+    {
+      "name": "os_login",
+      "value": "登录"
+    },
+    {
+      "name": "os_account_invalid",
+      "value": "请输入账号"
+    },
+    {
+      "name": "os_password_invalid",
+      "value": "请输入密码"
+    },
+    {
+      "name": "os_phone_number",
+      "value": "手机号"
+    },
+    {
+      "name": "os_sms_code",
+      "value": "验证码"
+    },
+    {
+      "name": "os_get_code",
+      "value": "获取验证码"
+    },
+    {
+      "name": "os_continue",
+      "value": "继续"
+    },
+    {
+      "name": "os_phone_invalid",
+      "value": "请输入正确手机号"
+    },
+    {
+      "name": "os_code_invalid",
+      "value": "请输入验证码"
+    },
+    {
+      "name": "os_login_failed",
+      "value": "登录失败，请重试"
+    },
+    {
+      "name": "os_code_failed",
+      "value": "验证码发送失败，请重试"
+    },
+    {
+      "name": "os_agree_terms",
+      "value": "我已阅读并同意用户协议和隐私政策"
+    },
+    {
+      "name": "os_terms",
+      "value": "用户协议"
+    },
+    {
+      "name": "os_privacy",
+      "value": "隐私政策"
+    },
+    {
+      "name": "os_agree_required",
+      "value": "请先同意用户协议和隐私政策"
+    },
+    {
+      "name": "os_about_intro",
+      "value": "便捷的即时通讯体验。"
+    },
+    {
+      "name": "os_saved_items",
+      "value": "我的收藏"
+    },
+    {
+      "name": "os_notify_messages",
+      "value": "新消息通知"
+    },
+    {
+      "name": "os_notify_preview",
+      "value": "通知显示消息详情"
+    },
+    {
+      "name": "os_notify_sound",
+      "value": "应用内提示音"
+    },
+    {
+      "name": "os_notify_vibrate",
+      "value": "应用内振动"
+    },
+    {
+      "name": "os_uikit_version",
+      "value": "UIKit版本"
+    },
+    {
+      "name": "os_sdk_version",
+      "value": "NIM SDK 版本"
+    },
+    {
+      "name": "os_switch_direction",
+      "value": "布局方向"
+    },
+    {
+      "name": "os_system_default",
+      "value": "自动"
+    },
+    {
+      "name": "os_confirm_logout",
+      "value": "退出 CommsEase？"
+    },
+    {
+      "name": "os_empty_saved",
+      "value": "暂无收藏"
+    },
+    {
+      "name": "os_reply",
+      "value": "回复"
+    },
+    {
+      "name": "os_forward",
+      "value": "转发"
+    },
+    {
+      "name": "os_select",
+      "value": "选择"
+    },
+    {
+      "name": "os_revoke",
+      "value": "撤回"
+    },
+    {
+      "name": "os_save_item",
+      "value": "收藏"
+    },
+    {
+      "name": "os_send",
+      "value": "发送"
+    },
+    {
+      "name": "os_message_placeholder",
+      "value": "输入消息…"
+    },
+    {
+      "name": "os_photos",
+      "value": "图片"
+    },
+    {
+      "name": "os_camera",
+      "value": "拍摄"
+    },
+    {
+      "name": "os_file",
+      "value": "文件"
+    },
+    {
+      "name": "os_location",
+      "value": "位置"
+    },
+    {
+      "name": "os_voice",
+      "value": "语音消息"
+    },
+    {
+      "name": "os_video",
+      "value": "视频"
+    },
+    {
+      "name": "os_photo",
+      "value": "图片"
+    },
+    {
+      "name": "os_chat_history",
+      "value": "聊天记录"
+    },
+    {
+      "name": "os_unsupported",
+      "value": "暂不支持的消息"
+    },
+    {
+      "name": "os_not_friend",
+      "value": "添加对方为好友后才能发送消息"
+    },
+    {
+      "name": "os_search_in_chat",
+      "value": "搜索聊天记录"
+    },
+    {
+      "name": "os_recording",
+      "value": "录音中…"
+    },
+    {
+      "name": "os_hold_to_talk",
+      "value": "按住说话"
+    },
+    {
+      "name": "os_optional_note",
+      "value": "附加留言"
+    },
+    {
+      "name": "os_merge_forward",
+      "value": "合并转发"
+    },
+    {
+      "name": "os_individual_forward",
+      "value": "逐条转发"
+    },
+    {
+      "name": "os_remove",
+      "value": "移除"
+    },
+    {
+      "name": "os_read",
+      "value": "已读"
+    },
+    {
+      "name": "os_unread_members",
+      "value": "未读"
+    },
+    {
+      "name": "os_typing",
+      "value": "正在输入…"
+    },
+    {
+      "name": "os_no_results",
+      "value": "无搜索结果"
+    },
+    {
+      "name": "os_search_account",
+      "value": "按账号查询"
+    },
+    {
+      "name": "os_logout_failed",
+      "value": "退出失败，请重试"
+    },
+    {
+      "name": "os_more",
+      "value": "更多"
+    },
+    {
+      "name": "os_confirm",
+      "value": "确认"
+    },
+    {
+      "name": "os_delete_friend",
+      "value": "删除好友"
+    },
+    {
+      "name": "os_delete_friend_confirm",
+      "value": "确定将此好友从联系人中删除？"
+    },
+    {
+      "name": "os_request_message",
+      "value": "申请消息"
+    },
+    {
+      "name": "os_remark",
+      "value": "备注"
+    },
+    {
+      "name": "os_unblock",
+      "value": "解除黑名单"
+    },
+    {
+      "name": "os_block",
+      "value": "加入黑名单"
+    },
+    {
+      "name": "os_block_confirm",
+      "value": "确定将此联系人加入黑名单？"
+    },
+    {
+      "name": "os_unblock_confirm",
+      "value": "确定解除此联系人的黑名单？"
+    },
+    {
+      "name": "os_block_list",
+      "value": "黑名单"
+    },
+    {
+      "name": "os_my_profile",
+      "value": "我的资料"
+    },
+    {
+      "name": "os_name",
+      "value": "昵称"
+    },
+    {
+      "name": "os_signature",
+      "value": "签名"
+    },
+    {
+      "name": "os_decline",
+      "value": "拒绝"
+    },
+    {
+      "name": "os_accept",
+      "value": "接受"
+    },
+    {
+      "name": "os_accepted",
+      "value": "已接受"
+    },
+    {
+      "name": "os_declined",
+      "value": "已拒绝"
+    },
+    {
+      "name": "os_pending",
+      "value": "待处理"
+    },
+    {
+      "name": "os_processed",
+      "value": "已处理"
+    },
+    {
+      "name": "os_no_requests",
+      "value": "暂无申请"
+    },
+    {
+      "name": "os_account_id",
+      "value": "账号 ID"
+    },
+    {
+      "name": "os_no_blocked",
+      "value": "暂无黑名单联系人"
+    },
+    {
+      "name": "os_my_groups",
+      "value": "我的群聊"
+    },
+    {
+      "name": "os_add_members",
+      "value": "添加成员"
+    },
+    {
+      "name": "os_members",
+      "value": "群成员"
+    },
+    {
+      "name": "os_managers",
+      "value": "群管理员"
+    },
+    {
+      "name": "os_add_administrator",
+      "value": "添加管理员"
+    },
+    {
+      "name": "os_remove_admin_confirm_title",
+      "value": "移除 %s 的管理员权限？"
+    },
+    {
+      "name": "os_group_permissions",
+      "value": "群权限"
+    },
+    {
+      "name": "os_transfer_owner",
+      "value": "转让群主"
+    },
+    {
+      "name": "os_transfer_owner_confirm",
+      "value": "确定将群主转让给所选成员？"
+    },
+    {
+      "name": "os_member_info",
+      "value": "群成员资料"
+    },
+    {
+      "name": "os_find_group",
+      "value": "查找群聊"
+    },
+    {
+      "name": "os_announcement",
+      "value": "群公告"
+    },
+    {
+      "name": "os_group_name",
+      "value": "群名称"
+    },
+    {
+      "name": "os_group_intro",
+      "value": "群简介"
+    },
+    {
+      "name": "os_group_edit_name",
+      "value": "编辑名称"
+    },
+    {
+      "name": "os_group_edit_description",
+      "value": "编辑描述"
+    },
+    {
+      "name": "os_my_group_nick",
+      "value": "我的群昵称"
+    },
+    {
+      "name": "os_group_info",
+      "value": "群资料"
+    },
+    {
+      "name": "os_owner",
+      "value": "群主"
+    },
+    {
+      "name": "os_manager",
+      "value": "管理员"
+    },
+    {
+      "name": "os_member_muted",
+      "value": "已禁言"
+    },
+    {
+      "name": "os_member_count",
+      "value": "%s 位成员"
+    },
+    {
+      "name": "os_group_avatar",
+      "value": "群头像"
+    },
+    {
+      "name": "os_mute_group",
+      "value": "群禁言"
+    },
+    {
+      "name": "os_unmute_group",
+      "value": "取消群禁言"
+    },
+    {
+      "name": "os_dismiss_group",
+      "value": "解散群聊"
+    },
+    {
+      "name": "os_dismiss_group_confirm",
+      "value": "确定为所有成员解散此群聊？"
+    },
+    {
+      "name": "os_leave_group",
+      "value": "退出群聊"
+    },
+    {
+      "name": "os_leave_group_confirm",
+      "value": "确定退出此群聊？"
+    },
+    {
+      "name": "os_remove_manager",
+      "value": "取消管理员"
+    },
+    {
+      "name": "os_set_manager",
+      "value": "设为管理员"
+    },
+    {
+      "name": "os_no_members",
+      "value": "暂无成员"
+    },
+    {
+      "name": "os_unmute_member",
+      "value": "取消成员禁言"
+    },
+    {
+      "name": "os_mute_member",
+      "value": "禁言成员"
+    },
+    {
+      "name": "os_remove_member",
+      "value": "移除成员"
+    },
+    {
+      "name": "os_remove_member_confirm",
+      "value": "确定将此成员移出群聊？"
+    },
+    {
+      "name": "os_remove_member_title",
+      "value": "移除 %s"
+    },
+    {
+      "name": "os_join_permission",
+      "value": "入群方式"
+    },
+    {
+      "name": "os_join_freely",
+      "value": "自由加入"
+    },
+    {
+      "name": "os_join_approval",
+      "value": "需申请审核"
+    },
+    {
+      "name": "os_invite_only",
+      "value": "仅限邀请"
+    },
+    {
+      "name": "os_invite_permission",
+      "value": "谁可以邀请成员"
+    },
+    {
+      "name": "os_admins_only",
+      "value": "群主"
+    },
+    {
+      "name": "os_all_members",
+      "value": "所有人"
+    },
+    {
+      "name": "os_edit_permission",
+      "value": "谁可以修改群资料"
+    },
+    {
+      "name": "os_invitation_approval",
+      "value": "被邀请人确认"
+    },
+    {
+      "name": "os_join_needs_approval",
+      "value": "入群需要审核"
+    },
+    {
+      "name": "os_approval_required",
+      "value": "需要确认"
+    },
+    {
+      "name": "os_approval_not_required",
+      "value": "直接加入"
+    },
+    {
+      "name": "os_open_group",
+      "value": "打开群聊"
+    },
+    {
+      "name": "os_join_group",
+      "value": "加入群聊"
+    },
+    {
+      "name": "os_no_groups",
+      "value": "暂无群聊"
+    },
+    {
+      "name": "os_group_id",
+      "value": "群 ID"
+    },
+    {
+      "name": "os_no_announcement",
+      "value": "暂无群公告"
+    },
+    {
+      "name": "os_phone",
+      "value": "手机号"
+    },
+    {
+      "name": "os_email",
+      "value": "邮箱"
+    },
+    {
+      "name": "os_birthday",
+      "value": "生日"
+    },
+    {
+      "name": "os_gender",
+      "value": "性别"
+    },
+    {
+      "name": "os_gender_male",
+      "value": "男"
+    },
+    {
+      "name": "os_gender_female",
+      "value": "女"
+    },
+    {
+      "name": "os_gender_other",
+      "value": "其他"
+    },
+    {
+      "name": "os_shared_media_count",
+      "value": "%s 张照片 · %s 个视频"
+    },
+    {
+      "name": "os_shared_files_count",
+      "value": "%s 个文件"
+    },
+    {
+      "name": "os_action_failed",
+      "value": "操作失败，请重试。"
+    },
+    {
+      "name": "os_delete_conversation_confirm",
+      "value": "删除这个会话？"
+    },
+    {
+      "name": "os_call_record",
+      "value": "通话"
+    },
+    {
+      "name": "os_incoming_call",
+      "value": "来电"
+    },
+    {
+      "name": "os_incoming_audio",
+      "value": "语音来电"
+    },
+    {
+      "name": "os_incoming_video",
+      "value": "视频来电"
+    },
+    {
+      "name": "os_call_failed",
+      "value": "无法发起通话，请重试。"
+    },
+    {
+      "name": "os_new_message",
+      "value": "新消息"
+    },
+    {
+      "name": "os_msg_action_failed",
+      "value": "操作失败，请重试。"
+    },
+    {
+      "name": "os_msg_attachment",
+      "value": "附件"
+    },
+    {
+      "name": "os_msg_call_cancelled",
+      "value": "已取消"
+    },
+    {
+      "name": "os_msg_call_declined",
+      "value": "已拒绝"
+    },
+    {
+      "name": "os_msg_call_ended",
+      "value": "通话结束"
+    },
+    {
+      "name": "os_msg_cannot_send",
+      "value": "当前会话无法发送消息"
+    },
+    {
+      "name": "os_msg_chat_history",
+      "value": "聊天记录"
+    },
+    {
+      "name": "os_msg_chat_info",
+      "value": "聊天信息"
+    },
+    {
+      "name": "os_msg_contacts",
+      "value": "联系人"
+    },
+    {
+      "name": "os_msg_copy",
+      "value": "复制"
+    },
+    {
+      "name": "os_msg_delete_body",
+      "value": "这些消息将从你的聊天记录中删除。"
+    },
+    {
+      "name": "os_msg_delete_title",
+      "value": "删除消息？"
+    },
+    {
+      "name": "os_msg_emoji",
+      "value": "表情"
+    },
+    {
+      "name": "os_msg_backspace",
+      "value": "退格"
+    },
+    {
+      "name": "os_msg_empty_chat",
+      "value": "暂无消息"
+    },
+    {
+      "name": "os_msg_file",
+      "value": "文件"
+    },
+    {
+      "name": "os_msg_forward",
+      "value": "转发"
+    },
+    {
+      "name": "os_msg_forward_merged",
+      "value": "合并转发"
+    },
+    {
+      "name": "os_msg_forward_separately",
+      "value": "逐条转发"
+    },
+    {
+      "name": "os_msg_forward_to",
+      "value": "转发给"
+    },
+    {
+      "name": "os_msg_hold_record",
+      "value": "按住录音"
+    },
+    {
+      "name": "os_msg_less_reactions",
+      "value": "收起评论表情"
+    },
+    {
+      "name": "os_msg_locate",
+      "value": "定位到聊天"
+    },
+    {
+      "name": "os_msg_location",
+      "value": "位置"
+    },
+    {
+      "name": "os_msg_media_unavailable",
+      "value": "媒体内容不可用"
+    },
+    {
+      "name": "os_msg_members_count",
+      "value": "%s 位成员"
+    },
+    {
+      "name": "os_msg_missed_call",
+      "value": "未接通"
+    },
+    {
+      "name": "os_msg_more_reactions",
+      "value": "更多评论表情"
+    },
+    {
+      "name": "os_msg_no_files",
+      "value": "暂无共享文件"
+    },
+    {
+      "name": "os_msg_no_media",
+      "value": "暂无共享图片和视频"
+    },
+    {
+      "name": "os_msg_no_messages",
+      "value": "暂无可显示的消息"
+    },
+    {
+      "name": "os_msg_no_results",
+      "value": "未找到消息"
+    },
+    {
+      "name": "os_msg_no_saved",
+      "value": "暂无收藏消息"
+    },
+    {
+      "name": "os_msg_no_targets",
+      "value": "未找到联系人或会话"
+    },
+    {
+      "name": "os_msg_none_read",
+      "value": "暂无已读成员"
+    },
+    {
+      "name": "os_msg_none_unread",
+      "value": "暂无未读成员"
+    },
+    {
+      "name": "os_msg_online",
+      "value": "在线"
+    },
+    {
+      "name": "os_msg_open",
+      "value": "打开"
+    },
+    {
+      "name": "os_msg_optional_note",
+      "value": "添加附言（选填）"
+    },
+    {
+      "name": "os_msg_photo",
+      "value": "图片"
+    },
+    {
+      "name": "os_msg_placeholder",
+      "value": "发送消息"
+    },
+    {
+      "name": "os_msg_react",
+      "value": "评论"
+    },
+    {
+      "name": "os_msg_read_count",
+      "value": "已读（%s）"
+    },
+    {
+      "name": "os_msg_read_receipts",
+      "value": "阅读状态"
+    },
+    {
+      "name": "os_msg_recall",
+      "value": "撤回"
+    },
+    {
+      "name": "os_msg_recalled",
+      "value": "一条消息已撤回"
+    },
+    {
+      "name": "os_msg_recent_chats",
+      "value": "最近聊天"
+    },
+    {
+      "name": "os_msg_reedit",
+      "value": "重新编辑"
+    },
+    {
+      "name": "os_msg_release_cancel",
+      "value": "松开取消"
+    },
+    {
+      "name": "os_msg_remove_saved",
+      "value": "移除收藏消息？"
+    },
+    {
+      "name": "os_msg_remove_saved_body",
+      "value": "此消息将从收藏中移除。"
+    },
+    {
+      "name": "os_msg_reply",
+      "value": "回复"
+    },
+    {
+      "name": "os_msg_reply_unavailable",
+      "value": "原消息不可用"
+    },
+    {
+      "name": "os_msg_retry",
+      "value": "重试"
+    },
+    {
+      "name": "os_msg_save",
+      "value": "收藏"
+    },
+    {
+      "name": "os_msg_saved_items",
+      "value": "收藏"
+    },
+    {
+      "name": "os_msg_saved_message",
+      "value": "收藏消息"
+    },
+    {
+      "name": "os_msg_saved_unavailable",
+      "value": "此收藏内容不可用"
+    },
+    {
+      "name": "os_msg_search",
+      "value": "搜索消息"
+    },
+    {
+      "name": "os_msg_search_hint",
+      "value": "搜索当前聊天的文字消息"
+    },
+    {
+      "name": "os_msg_search_people",
+      "value": "搜索联系人和会话"
+    },
+    {
+      "name": "os_msg_search_placeholder",
+      "value": "搜索消息"
+    },
+    {
+      "name": "os_msg_search_tab_messages",
+      "value": "消息"
+    },
+    {
+      "name": "os_msg_search_tab_files",
+      "value": "文档"
+    },
+    {
+      "name": "os_msg_search_tab_media",
+      "value": "图片/视频"
+    },
+    {
+      "name": "os_msg_search_empty",
+      "value": "搜索消息"
+    },
+    {
+      "name": "os_msg_select",
+      "value": "多选"
+    },
+    {
+      "name": "os_msg_selected_count",
+      "value": "已选 %s 条"
+    },
+    {
+      "name": "os_msg_send",
+      "value": "发送"
+    },
+    {
+      "name": "os_msg_sent",
+      "value": "已发送"
+    },
+    {
+      "name": "os_msg_share",
+      "value": "分享"
+    },
+    {
+      "name": "os_msg_shared_files",
+      "value": "共享文件"
+    },
+    {
+      "name": "os_msg_shared_media",
+      "value": "共享媒体"
+    },
+    {
+      "name": "os_msg_slide_cancel",
+      "value": "上滑取消 · 松开发送"
+    },
+    {
+      "name": "os_msg_typing",
+      "value": "正在输入…"
+    },
+    {
+      "name": "os_msg_unread_count",
+      "value": "未读（%s）"
+    },
+    {
+      "name": "os_msg_unsupported",
+      "value": "暂不支持的消息"
+    },
+    {
+      "name": "os_msg_video",
+      "value": "视频"
+    },
+    {
+      "name": "os_msg_video_call",
+      "value": "视频通话"
+    },
+    {
+      "name": "os_msg_voice",
+      "value": "语音消息"
+    },
+    {
+      "name": "os_msg_voice_call",
+      "value": "语音通话"
+    },
+    {
+      "name": "os_msg_you_recalled",
+      "value": "你撤回了一条消息"
+    },
+    {
+      "name": "os_operation_failed",
+      "value": "操作失败，请重试。"
+    },
+    {
+      "name": "os_operation_succeeded",
+      "value": "操作成功"
+    },
+    {
+      "name": "os_permission_denied",
+      "value": "暂无此操作权限。"
+    },
+    {
+      "name": "os_no_user_found",
+      "value": "未找到此账号"
+    },
+    {
+      "name": "os_members_failed",
+      "value": "%s 位成员邀请失败"
+    },
+    {
+      "name": "os_msg_search_members",
+      "value": "搜索群成员"
+    },
+    {
+      "name": "os_msg_mention_all",
+      "value": "所有人"
+    },
+    {
+      "name": "os_msg_reapply_friend",
+      "value": "重新申请好友"
+    },
+    {
+      "name": "os_msg_merge_failed",
+      "value": "聊天记录加载失败"
+    },
+    {
+      "name": "os_msg_call_busy",
+      "value": "对方忙线"
+    },
+    {
+      "name": "os_msg_receipts_unavailable",
+      "value": "阅读详情暂不可用"
+    },
+    {
+      "name": "os_msg_save_album",
+      "value": "保存到相册"
+    },
+    {
+      "name": "os_msg_saved_album",
+      "value": "已保存到相册"
+    },
+    {
+      "name": "os_msg_save_album_failed",
+      "value": "保存到相册失败"
+    },
+    {
+      "name": "os_msg_voice_history",
+      "value": "[语音消息] %s 秒"
+    },
+    {
+      "name": "os_links",
+      "value": "链接"
+    },
+    {
+      "name": "os_groups_in_common",
+      "value": "共同群聊"
+    },
+    {
+      "name": "os_no_common_groups",
+      "value": "暂不支持查询共同群聊"
+    },
+    {
+      "name": "os_customise_chat",
+      "value": "聊天外观"
+    },
+    {
+      "name": "os_wallpaper_chat_colour",
+      "value": "背景 · 聊天颜色"
+    },
+    {
+      "name": "os_unavailable_content",
+      "value": "暂无内容"
+    },
+    {
+      "name": "os_block_contact",
+      "value": "屏蔽 %s"
+    },
+    {
+      "name": "os_feature_unavailable",
+      "value": "暂不可用"
+    },
+    {
+      "name": "os_audio",
+      "value": "音频"
+    },
+    {
+      "name": "os_channels",
+      "value": "频道"
+    },
+    {
+      "name": "os_recent",
+      "value": "最近搜索"
+    },
+    {
+      "name": "os_friend_section",
+      "value": "好友"
+    },
+    {
+      "name": "os_discussion",
+      "value": "讨论组"
+    },
+    {
+      "name": "os_discussion_group",
+      "value": "发起讨论"
+    },
+    {
+      "name": "os_advanced_group",
+      "value": "高级群"
+    },
+    {
+      "name": "os_no_channels",
+      "value": "暂无可用频道"
+    },
+    {
+      "name": "os_msg_replying_to",
+      "value": "回复 %s"
+    },
+    {
+      "name": "os_msg_recents",
+      "value": "最近使用"
+    },
+    {
+      "name": "os_msg_all_emojis",
+      "value": "全部表情"
+    },
+    {
+      "name": "os_msg_shoot",
+      "value": "拍摄"
+    },
+    {
+      "name": "os_msg_finger_guessing",
+      "value": "猜拳"
+    },
+    {
+      "name": "os_msg_notification",
+      "value": "通知"
+    },
+    {
+      "name": "os_msg_expand_images",
+      "value": "展开 %s 张"
+    },
+    {
+      "name": "os_msg_mark",
+      "value": "标记"
+    },
+    {
+      "name": "os_msg_memoji",
+      "value": "拟我表情"
+    },
+    {
+      "name": "os_msg_ui_unavailable",
+      "value": "暂不可用"
+    },
+    {
+      "name": "os_stickers",
+      "value": "贴纸"
+    },
+    {
+      "name": "os_favourites",
+      "value": "收藏表情"
+    },
+    {
+      "name": "os_msg_unsend",
+      "value": "撤回"
+    },
+    {
+      "name": "os_msg_recall_title",
+      "value": "撤回消息"
+    },
+    {
+      "name": "os_msg_recall_confirm",
+      "value": "确定要撤回这条消息吗？"
+    },
+    {
+      "name": "os_msg_favorite",
+      "value": "收藏"
+    },
+    {
+      "name": "os_msg_take_video",
+      "value": "拍摄视频"
+    },
+    {
+      "name": "os_shared_media_count_one_one",
+      "value": "%s 张照片 · %s 个视频"
+    },
+    {
+      "name": "os_shared_media_count_one_many",
+      "value": "%s 张照片 · %s 个视频"
+    },
+    {
+      "name": "os_shared_media_count_many_one",
+      "value": "%s 张照片 · %s 个视频"
+    },
+    {
+      "name": "os_shared_files_count_one",
+      "value": "%s 个文件"
+    },
+    {
+      "name": "os_msg_tool_video_call",
+      "value": "视频通话"
+    },
+    {
+      "name": "os_msg_tool_finger_guessing",
+      "value": "猜拳"
+    },
+    {
+      "name": "os_team_settings",
+      "value": "设置"
+    },
+    {
+      "name": "os_team_my_settings",
+      "value": "我的设置"
+    },
+    {
+      "name": "os_team_permission",
+      "value": "权限"
+    },
+    {
+      "name": "os_team_history",
+      "value": "历史消息"
+    },
+    {
+      "name": "os_team_selected",
+      "value": "已选 %s"
+    },
+    {
+      "name": "os_team_avatar_text",
+      "value": "输入头像文字"
+    },
+    {
+      "name": "os_team_select_icon",
+      "value": "选择图标"
+    },
+    {
+      "name": "os_team_change_avatar",
+      "value": "更换头像"
+    },
+    {
+      "name": "os_team_avatar",
+      "value": "头像"
+    },
+    {
+      "name": "os_team_shoot",
+      "value": "拍照"
+    },
+    {
+      "name": "os_team_album",
+      "value": "相册"
+    },
+    {
+      "name": "os_team_invite_members",
+      "value": "邀请新成员"
+    },
+    {
+      "name": "os_team_add",
+      "value": "添加"
+    },
+    {
+      "name": "os_team_pin_chat",
+      "value": "置顶聊天"
+    },
+    {
+      "name": "os_msg_keyboard",
+      "value": "键盘"
+    },
+    {
+      "name": "os_search_group",
+      "value": "搜索群组"
+    },
+    {
+      "name": "os_expired",
+      "value": "已过期"
+    },
+    {
+      "name": "os_added",
+      "value": "已添加"
+    },
+    {
+      "name": "os_group_unavailable",
+      "value": "该群已不可用"
+    },
+    {
+      "name": "os_close",
+      "value": "关闭"
+    },
+    {
+      "name": "os_guess_rock",
+      "value": "石头"
+    },
+    {
+      "name": "os_guess_scissors",
+      "value": "剪刀"
+    },
+    {
+      "name": "os_guess_paper",
+      "value": "布"
+    },
+    {
+      "name": "os_notice_you",
+      "value": "你"
+    },
+    {
+      "name": "os_notice_member",
+      "value": "群成员"
+    },
+    {
+      "name": "os_notice_message",
+      "value": "系统通知"
+    },
+    {
+      "name": "os_notice_group_updated",
+      "value": "%1$s更新了群设置"
+    },
+    {
+      "name": "os_notice_invited",
+      "value": "%1$s邀请%2$s加入群聊"
+    },
+    {
+      "name": "os_notice_removed",
+      "value": "%1$s被移出群聊"
+    },
+    {
+      "name": "os_notice_left",
+      "value": "%1$s退出了群聊"
+    },
+    {
+      "name": "os_notice_disbanded",
+      "value": "%1$s解散了群聊"
+    },
+    {
+      "name": "os_notice_transferred",
+      "value": "%1$s将群主身份转移给%2$s"
+    },
+    {
+      "name": "os_notice_joined",
+      "value": "%1$s加入了群聊"
+    },
+    {
+      "name": "os_notice_admin_added",
+      "value": "%1$s被设为管理员"
+    },
+    {
+      "name": "os_notice_admin_removed",
+      "value": "%1$s被取消管理员身份"
+    },
+    {
+      "name": "os_notice_member_muted",
+      "value": "%1$s被禁言"
+    },
+    {
+      "name": "os_notice_member_unmuted",
+      "value": "%1$s被解除禁言"
+    },
+    {
+      "name": "os_notice_member_updated",
+      "value": "%1$s的发言权限已更新"
+    },
+    {
+      "name": "os_notice_group_name",
+      "value": "%1$s将群名称修改为%2$s"
+    },
+    {
+      "name": "os_notice_announcement",
+      "value": "%1$s更新了群公告"
+    },
+    {
+      "name": "os_notice_intro",
+      "value": "%1$s更新了群介绍"
+    },
+    {
+      "name": "os_notice_avatar",
+      "value": "%1$s更新了群头像"
+    },
+    {
+      "name": "os_notice_invite_all",
+      "value": "%1$s设置所有人均可邀请成员"
+    },
+    {
+      "name": "os_notice_invite_admin",
+      "value": "%1$s设置仅管理员可邀请成员"
+    },
+    {
+      "name": "os_notice_edit_all",
+      "value": "%1$s设置所有人均可修改群资料"
+    },
+    {
+      "name": "os_notice_edit_admin",
+      "value": "%1$s设置仅管理员可修改群资料"
+    },
+    {
+      "name": "os_notice_mute_all",
+      "value": "群聊已开启全员禁言"
+    },
+    {
+      "name": "os_notice_unmute_all",
+      "value": "群聊已关闭全员禁言"
+    },
+    {
+      "name": "os_notice_consent_on",
+      "value": "%1$s开启了邀请入群需对方同意"
+    },
+    {
+      "name": "os_notice_consent_off",
+      "value": "%1$s关闭了邀请入群需对方同意"
+    },
+    {
+      "name": "os_notice_approval_off",
+      "value": "%1$s关闭了入群审核"
+    },
+    {
+      "name": "os_notice_approval_on",
+      "value": "%1$s开启了入群审核"
+    },
+    {
+      "name": "os_notice_at_all",
+      "value": "%1$s设置所有人均可@全体成员"
+    },
+    {
+      "name": "os_notice_at_admin",
+      "value": "%1$s设置仅管理员可@全体成员"
+    },
+    {
+      "name": "os_notice_pinned",
+      "value": "%1$s置顶了一条消息"
+    },
+    {
+      "name": "os_notice_unpinned",
+      "value": "%1$s取消了消息置顶"
+    },
+    {
+      "name": "os_notice_pin_all",
+      "value": "%1$s设置所有人均可置顶消息"
+    },
+    {
+      "name": "os_notice_pin_admin",
+      "value": "%1$s设置仅管理员可置顶消息"
+    },
+    {
+      "name": "os_search_user",
+      "value": "搜索用户"
+    },
+    {
+      "name": "os_no_group_found",
+      "value": "未找到该群"
+    },
+    {
+      "name": "os_clear_search",
+      "value": "清空搜索"
+    },
+    {
+      "name": "os_leave_discussion",
+      "value": "退出讨论组"
+    },
+    {
+      "name": "os_leave_discussion_confirm",
+      "value": "确定退出此讨论组？"
+    },
+    {
+      "name": "os_clear_verification",
+      "value": "清空"
+    },
+    {
+      "name": "os_clear_verification_confirm",
+      "value": "确定清空当前分类的验证消息？"
+    },
+    {
+      "name": "os_select_contacts",
+      "value": "选择联系人"
+    },
+    {
+      "name": "os_select_contacts_count",
+      "value": "选择联系人（%s）"
+    },
+    {
+      "name": "os_add_contacts",
+      "value": "添加联系人"
+    },
+    {
+      "name": "os_msg_pinned_message",
+      "value": "已标记消息"
+    },
+    {
+      "name": "os_msg_pinned_by",
+      "value": "%s 已标记"
+    },
+    {
+      "name": "os_msg_unpin",
+      "value": "取消标记"
+    },
+    {
+      "name": "os_msg_pin_unavailable",
+      "value": "消息已失效"
+    },
+    {
+      "name": "os_msg_forward_note",
+      "value": "写一条消息"
+    },
+    {
+      "name": "os_msg_tool_call",
+      "value": "语音通话"
+    },
+    {
+      "name": "os_team_mark",
+      "value": "标记"
+    },
+    {
+      "name": "os_chat_settings",
+      "value": "聊天设置"
+    },
+    {
+      "name": "os_msg_pinned_messages",
+      "value": "标记"
+    },
+    {
+      "name": "os_msg_no_pins",
+      "value": "暂无标记消息"
+    },
+    {
+      "name": "os_msg_view_in_chat",
+      "value": "在聊天中查看"
+    },
+    {
+      "name": "os_msg_pinned_title",
+      "value": "标记"
+    },
+    {
+      "name": "os_refresh",
+      "value": "刷新"
+    },
+    {
+      "name": "os_group_exit_notice",
+      "value": "您已被移出群聊或该群聊已被解散"
+    },
+    {
+      "name": "os_delete_chat_title",
+      "value": "删除会话"
+    },
+    {
+      "name": "os_delete_chat_message",
+      "value": "确定要删除与%s的会话吗？"
+    },
+    {
+      "name": "os_search_people",
+      "value": "搜索用户"
+    },
+    {
+      "name": "os_search_result_id",
+      "value": "ID：%s"
+    },
+    {
+      "name": "os_search_result_group_id",
+      "value": "群 ID：%s"
+    },
+    {
+      "name": "os_request",
+      "value": "申请"
+    },
+    {
+      "name": "os_contact_entry_new_label",
+      "value": "添加好友"
+    },
+    {
+      "name": "os_contact_entry_group_label",
+      "value": "我的群组"
+    },
+    {
+      "name": "os_contact_entry_blocked_label",
+      "value": "黑名单"
+    },
+    {
+      "name": "os_contact_entry_verification_label",
+      "value": "验证消息"
+    },
+    {
+      "name": "os_profile_basic_information",
+      "value": "基本信息"
+    },
+    {
+      "name": "os_profile_more_action",
+      "value": "更多操作"
+    },
+    {
+      "name": "os_profile_pinned_messages",
+      "value": "标记"
+    },
+    {
+      "name": "os_join_group_request",
+      "value": "申请加入群组"
+    },
+    {
+      "name": "os_group_owner",
+      "value": "群主"
+    },
+    {
+      "name": "os_profile_block_person",
+      "value": "确定拉黑%s？"
+    },
+    {
+      "name": "os_mobile",
+      "value": "手机号"
+    },
+    {
+      "name": "os_copied",
+      "value": "已复制"
+    },
+    {
+      "name": "os_msg_forwarded",
+      "value": "已转发"
+    },
+    {
+      "name": "os_msg_favorited",
+      "value": "已收藏"
+    },
+    {
+      "name": "os_forward_friends",
+      "value": "好友"
+    },
+    {
+      "name": "os_mentioned_you",
+      "value": "有人@我"
+    },
+    {
+      "name": "os_profile_pinned_count",
+      "value": "%1$s 条标记"
+    },
+    {
+      "name": "os_notify_system_settings",
+      "value": "系统通知设置"
+    },
+    {
+      "name": "os_video_play",
+      "value": "播放"
+    },
+    {
+      "name": "os_video_pause",
+      "value": "暂停"
+    },
+    {
+      "name": "os_msg_sending",
+      "value": "发送中"
+    },
+    {
+      "name": "os_conversation_notification",
+      "value": "通知消息"
+    },
+    {
+      "name": "os_conversation_tip",
+      "value": "提醒消息"
+    },
+    {
+      "name": "os_group_owner_role",
+      "value": "群主"
+    },
+    {
+      "name": "os_group_admin_role",
+      "value": "管理员"
+    },
+    {
+      "name": "os_team_add_member_count",
+      "value": "添加成员 %s"
+    },
+    {
+      "name": "os_create_group_chat",
+      "value": "创建群聊"
+    },
+    {
+      "name": "os_create_selected_members",
+      "value": "已选成员 %s"
+    },
+    {
+      "name": "os_create_group_name_optional",
+      "value": "群名称（选填）"
+    },
+    {
+      "name": "os_create_members_count",
+      "value": "成员 %s"
+    }
+  ]
+}

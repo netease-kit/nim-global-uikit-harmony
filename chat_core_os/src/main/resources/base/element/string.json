@@ -1,0 +1,1888 @@
+{
+  "string": [
+    {
+      "name": "os_app_name",
+      "value": "CommsEase"
+    },
+    {
+      "name": "os_chats",
+      "value": "Chat"
+    },
+    {
+      "name": "os_contacts",
+      "value": "Contacts"
+    },
+    {
+      "name": "os_settings",
+      "value": "Setting"
+    },
+    {
+      "name": "os_appearance",
+      "value": "Appearance"
+    },
+    {
+      "name": "os_light",
+      "value": "Light"
+    },
+    {
+      "name": "os_dark",
+      "value": "Dark"
+    },
+    {
+      "name": "os_language",
+      "value": "Language"
+    },
+    {
+      "name": "os_language_english",
+      "value": "English"
+    },
+    {
+      "name": "os_language_arabic",
+      "value": "العربية"
+    },
+    {
+      "name": "os_language_chinese",
+      "value": "简体中文"
+    },
+    {
+      "name": "os_all",
+      "value": "All"
+    },
+    {
+      "name": "os_unread",
+      "value": "Unread"
+    },
+    {
+      "name": "os_groups",
+      "value": "Groups"
+    },
+    {
+      "name": "os_new_chat",
+      "value": "New chat"
+    },
+    {
+      "name": "os_new_contacts",
+      "value": "Verify Messages"
+    },
+    {
+      "name": "os_friend_requests",
+      "value": "Verify Messages"
+    },
+    {
+      "name": "os_verify_tab_friend",
+      "value": "Friends"
+    },
+    {
+      "name": "os_verify_tab_group",
+      "value": "Groups"
+    },
+    {
+      "name": "os_team_verify_empty",
+      "value": "No group verification messages"
+    },
+    {
+      "name": "os_team_verify_application",
+      "value": "Requested to join"
+    },
+    {
+      "name": "os_team_verify_invitation",
+      "value": "Invited to join"
+    },
+    {
+      "name": "os_team_verify_accept_application",
+      "value": "Application approved"
+    },
+    {
+      "name": "os_team_verify_reject_application",
+      "value": "Application rejected"
+    },
+    {
+      "name": "os_team_verify_accept_invitation",
+      "value": "Invitation accepted"
+    },
+    {
+      "name": "os_team_verify_reject_invitation",
+      "value": "Invitation rejected"
+    },
+    {
+      "name": "os_friend_requests_count",
+      "value": "Verify Messages (%s)"
+    },
+    {
+      "name": "os_group_requests",
+      "value": "Group requests"
+    },
+    {
+      "name": "os_search",
+      "value": "Search"
+    },
+    {
+      "name": "os_search_contacts",
+      "value": "Search Contacts"
+    },
+    {
+      "name": "os_search_messages",
+      "value": "Search Message"
+    },
+    {
+      "name": "os_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "os_save",
+      "value": "Save"
+    },
+    {
+      "name": "os_done",
+      "value": "Done"
+    },
+    {
+      "name": "os_clear_input",
+      "value": "Clear input"
+    },
+    {
+      "name": "os_copy",
+      "value": "Copy"
+    },
+    {
+      "name": "os_delete",
+      "value": "Delete"
+    },
+    {
+      "name": "os_retry",
+      "value": "Retry"
+    },
+    {
+      "name": "os_empty_chats",
+      "value": "No conversations yet"
+    },
+    {
+      "name": "os_empty_contacts",
+      "value": "No contacts yet"
+    },
+    {
+      "name": "os_add_friend",
+      "value": "Add Friend"
+    },
+    {
+      "name": "os_notifications",
+      "value": "Notifications"
+    },
+    {
+      "name": "os_about",
+      "value": "About CommsEase"
+    },
+    {
+      "name": "os_log_out",
+      "value": "Log Out"
+    },
+    {
+      "name": "os_chat_title",
+      "value": "Chat"
+    },
+    {
+      "name": "os_group_entry",
+      "value": "Group"
+    },
+    {
+      "name": "os_loading",
+      "value": "Loading…"
+    },
+    {
+      "name": "os_load_failed",
+      "value": "Unable to load. Try again."
+    },
+    {
+      "name": "os_pin",
+      "value": "Pin"
+    },
+    {
+      "name": "os_unpin",
+      "value": "Unpin"
+    },
+    {
+      "name": "os_mute",
+      "value": "Mute notifications"
+    },
+    {
+      "name": "os_unmute",
+      "value": "Unmute notifications"
+    },
+    {
+      "name": "os_new_group",
+      "value": "New Group"
+    },
+    {
+      "name": "os_back",
+      "value": "Back"
+    },
+    {
+      "name": "os_message",
+      "value": "Message"
+    },
+    {
+      "name": "os_audio_call",
+      "value": "Audio"
+    },
+    {
+      "name": "os_video_call",
+      "value": "Video"
+    },
+    {
+      "name": "os_shared_content",
+      "value": "Shared Content"
+    },
+    {
+      "name": "os_media",
+      "value": "Media"
+    },
+    {
+      "name": "os_documents",
+      "value": "Documents"
+    },
+    {
+      "name": "os_welcome",
+      "value": "Welcome to CommsEase"
+    },
+    {
+      "name": "os_welcome_subtitle",
+      "value": "Connect with the people who matter"
+    },
+    {
+      "name": "os_get_started",
+      "value": "Get started"
+    },
+    {
+      "name": "os_register_login",
+      "value": "Register / Log in"
+    },
+    {
+      "name": "os_account",
+      "value": "Account"
+    },
+    {
+      "name": "os_password",
+      "value": "Password"
+    },
+    {
+      "name": "os_login",
+      "value": "Log in"
+    },
+    {
+      "name": "os_account_invalid",
+      "value": "Enter your account"
+    },
+    {
+      "name": "os_password_invalid",
+      "value": "Enter your password"
+    },
+    {
+      "name": "os_phone_number",
+      "value": "Phone number"
+    },
+    {
+      "name": "os_sms_code",
+      "value": "Verification code"
+    },
+    {
+      "name": "os_get_code",
+      "value": "Get code"
+    },
+    {
+      "name": "os_continue",
+      "value": "Continue"
+    },
+    {
+      "name": "os_phone_invalid",
+      "value": "Enter a valid phone number"
+    },
+    {
+      "name": "os_code_invalid",
+      "value": "Enter the verification code"
+    },
+    {
+      "name": "os_login_failed",
+      "value": "Unable to log in. Try again."
+    },
+    {
+      "name": "os_code_failed",
+      "value": "Unable to send the code. Try again."
+    },
+    {
+      "name": "os_agree_terms",
+      "value": "I have read and agree to the terms and privacy policy"
+    },
+    {
+      "name": "os_terms",
+      "value": "Terms of Service"
+    },
+    {
+      "name": "os_privacy",
+      "value": "Privacy Policy"
+    },
+    {
+      "name": "os_agree_required",
+      "value": "Please accept the terms and privacy policy"
+    },
+    {
+      "name": "os_about_intro",
+      "value": "Instant messaging for everyday conversations."
+    },
+    {
+      "name": "os_saved_items",
+      "value": "Favorites"
+    },
+    {
+      "name": "os_notify_messages",
+      "value": "New message notifications"
+    },
+    {
+      "name": "os_notify_preview",
+      "value": "Show message previews"
+    },
+    {
+      "name": "os_notify_sound",
+      "value": "In-app sound"
+    },
+    {
+      "name": "os_notify_vibrate",
+      "value": "In-app vibration"
+    },
+    {
+      "name": "os_uikit_version",
+      "value": "UIKit version"
+    },
+    {
+      "name": "os_sdk_version",
+      "value": "NIM SDK version"
+    },
+    {
+      "name": "os_switch_direction",
+      "value": "Layout direction"
+    },
+    {
+      "name": "os_system_default",
+      "value": "Automatic"
+    },
+    {
+      "name": "os_confirm_logout",
+      "value": "Log out of CommsEase?"
+    },
+    {
+      "name": "os_empty_saved",
+      "value": "No saved items yet"
+    },
+    {
+      "name": "os_reply",
+      "value": "Reply"
+    },
+    {
+      "name": "os_forward",
+      "value": "Forward"
+    },
+    {
+      "name": "os_select",
+      "value": "Select"
+    },
+    {
+      "name": "os_revoke",
+      "value": "Recall"
+    },
+    {
+      "name": "os_save_item",
+      "value": "Save"
+    },
+    {
+      "name": "os_send",
+      "value": "Send"
+    },
+    {
+      "name": "os_message_placeholder",
+      "value": "Message…"
+    },
+    {
+      "name": "os_photos",
+      "value": "Photos"
+    },
+    {
+      "name": "os_camera",
+      "value": "Camera"
+    },
+    {
+      "name": "os_file",
+      "value": "File"
+    },
+    {
+      "name": "os_location",
+      "value": "Location"
+    },
+    {
+      "name": "os_voice",
+      "value": "Voice message"
+    },
+    {
+      "name": "os_video",
+      "value": "Video"
+    },
+    {
+      "name": "os_photo",
+      "value": "Photo"
+    },
+    {
+      "name": "os_chat_history",
+      "value": "Chat history"
+    },
+    {
+      "name": "os_unsupported",
+      "value": "Unsupported message"
+    },
+    {
+      "name": "os_not_friend",
+      "value": "Add this contact as a friend to send messages"
+    },
+    {
+      "name": "os_search_in_chat",
+      "value": "Search in chat"
+    },
+    {
+      "name": "os_recording",
+      "value": "Recording…"
+    },
+    {
+      "name": "os_hold_to_talk",
+      "value": "Hold to talk"
+    },
+    {
+      "name": "os_optional_note",
+      "value": "Add a message"
+    },
+    {
+      "name": "os_merge_forward",
+      "value": "Merge and forward"
+    },
+    {
+      "name": "os_individual_forward",
+      "value": "Forward individually"
+    },
+    {
+      "name": "os_remove",
+      "value": "Remove"
+    },
+    {
+      "name": "os_read",
+      "value": "Read"
+    },
+    {
+      "name": "os_unread_members",
+      "value": "Unread"
+    },
+    {
+      "name": "os_typing",
+      "value": "typing…"
+    },
+    {
+      "name": "os_no_results",
+      "value": "No results"
+    },
+    {
+      "name": "os_search_account",
+      "value": "Search by account ID"
+    },
+    {
+      "name": "os_logout_failed",
+      "value": "Unable to log out. Try again."
+    },
+    {
+      "name": "os_more",
+      "value": "More"
+    },
+    {
+      "name": "os_confirm",
+      "value": "Confirm"
+    },
+    {
+      "name": "os_delete_friend",
+      "value": "Delete friend"
+    },
+    {
+      "name": "os_delete_friend_confirm",
+      "value": "Delete this friend from your contacts?"
+    },
+    {
+      "name": "os_request_message",
+      "value": "Request message"
+    },
+    {
+      "name": "os_remark",
+      "value": "Remark"
+    },
+    {
+      "name": "os_unblock",
+      "value": "Unblock"
+    },
+    {
+      "name": "os_block",
+      "value": "Block"
+    },
+    {
+      "name": "os_block_confirm",
+      "value": "Block this contact?"
+    },
+    {
+      "name": "os_unblock_confirm",
+      "value": "Unblock this contact?"
+    },
+    {
+      "name": "os_block_list",
+      "value": "Blocklist"
+    },
+    {
+      "name": "os_my_profile",
+      "value": "My profile"
+    },
+    {
+      "name": "os_name",
+      "value": "Name"
+    },
+    {
+      "name": "os_signature",
+      "value": "About"
+    },
+    {
+      "name": "os_decline",
+      "value": "Decline"
+    },
+    {
+      "name": "os_accept",
+      "value": "Accept"
+    },
+    {
+      "name": "os_accepted",
+      "value": "Accepted"
+    },
+    {
+      "name": "os_declined",
+      "value": "Declined"
+    },
+    {
+      "name": "os_pending",
+      "value": "Pending"
+    },
+    {
+      "name": "os_processed",
+      "value": "Processed"
+    },
+    {
+      "name": "os_no_requests",
+      "value": "No requests yet"
+    },
+    {
+      "name": "os_account_id",
+      "value": "Account ID"
+    },
+    {
+      "name": "os_no_blocked",
+      "value": "No blocked contacts"
+    },
+    {
+      "name": "os_my_groups",
+      "value": "My Groups"
+    },
+    {
+      "name": "os_add_members",
+      "value": "Add members"
+    },
+    {
+      "name": "os_members",
+      "value": "Members"
+    },
+    {
+      "name": "os_managers",
+      "value": "Group administrators"
+    },
+    {
+      "name": "os_add_administrator",
+      "value": "Add Administrator"
+    },
+    {
+      "name": "os_remove_admin_confirm_title",
+      "value": "Remove %s's admin privileges?"
+    },
+    {
+      "name": "os_group_permissions",
+      "value": "Group permissions"
+    },
+    {
+      "name": "os_transfer_owner",
+      "value": "Transfer ownership"
+    },
+    {
+      "name": "os_transfer_owner_confirm",
+      "value": "Transfer this group to the selected member?"
+    },
+    {
+      "name": "os_member_info",
+      "value": "Member info"
+    },
+    {
+      "name": "os_find_group",
+      "value": "Find group"
+    },
+    {
+      "name": "os_announcement",
+      "value": "Group announcement"
+    },
+    {
+      "name": "os_group_name",
+      "value": "Group Name"
+    },
+    {
+      "name": "os_group_intro",
+      "value": "Group Description"
+    },
+    {
+      "name": "os_group_edit_name",
+      "value": "Edit Name"
+    },
+    {
+      "name": "os_group_edit_description",
+      "value": "Edit Description"
+    },
+    {
+      "name": "os_my_group_nick",
+      "value": "My nickname in the group"
+    },
+    {
+      "name": "os_group_info",
+      "value": "Group info"
+    },
+    {
+      "name": "os_owner",
+      "value": "Owner"
+    },
+    {
+      "name": "os_manager",
+      "value": "Administrator"
+    },
+    {
+      "name": "os_member_muted",
+      "value": "Muted"
+    },
+    {
+      "name": "os_member_count",
+      "value": "%s members"
+    },
+    {
+      "name": "os_group_avatar",
+      "value": "Group photo"
+    },
+    {
+      "name": "os_mute_group",
+      "value": "Group mute"
+    },
+    {
+      "name": "os_unmute_group",
+      "value": "Unmute group members"
+    },
+    {
+      "name": "os_dismiss_group",
+      "value": "Disband Group"
+    },
+    {
+      "name": "os_dismiss_group_confirm",
+      "value": "Disband this group for all members?"
+    },
+    {
+      "name": "os_leave_group",
+      "value": "Leave group"
+    },
+    {
+      "name": "os_leave_group_confirm",
+      "value": "Leave this group?"
+    },
+    {
+      "name": "os_remove_manager",
+      "value": "Remove administrator"
+    },
+    {
+      "name": "os_set_manager",
+      "value": "Make administrator"
+    },
+    {
+      "name": "os_no_members",
+      "value": "No members found"
+    },
+    {
+      "name": "os_unmute_member",
+      "value": "Unmute member"
+    },
+    {
+      "name": "os_mute_member",
+      "value": "Mute member"
+    },
+    {
+      "name": "os_remove_member",
+      "value": "Remove member"
+    },
+    {
+      "name": "os_remove_member_confirm",
+      "value": "Remove this member from the group?"
+    },
+    {
+      "name": "os_remove_member_title",
+      "value": "Remove %s"
+    },
+    {
+      "name": "os_join_permission",
+      "value": "Joining the group"
+    },
+    {
+      "name": "os_join_freely",
+      "value": "Anyone can join"
+    },
+    {
+      "name": "os_join_approval",
+      "value": "Require approval"
+    },
+    {
+      "name": "os_invite_only",
+      "value": "Invitation only"
+    },
+    {
+      "name": "os_invite_permission",
+      "value": "Invite others"
+    },
+    {
+      "name": "os_admins_only",
+      "value": "Group owner"
+    },
+    {
+      "name": "os_all_members",
+      "value": "Everyone"
+    },
+    {
+      "name": "os_edit_permission",
+      "value": "Edit group info"
+    },
+    {
+      "name": "os_invitation_approval",
+      "value": "Require invitee's consent?"
+    },
+    {
+      "name": "os_join_needs_approval",
+      "value": "Join needs approval"
+    },
+    {
+      "name": "os_approval_required",
+      "value": "Acceptance required"
+    },
+    {
+      "name": "os_approval_not_required",
+      "value": "Join directly"
+    },
+    {
+      "name": "os_open_group",
+      "value": "Open group"
+    },
+    {
+      "name": "os_join_group",
+      "value": "Join Group"
+    },
+    {
+      "name": "os_no_groups",
+      "value": "No groups yet"
+    },
+    {
+      "name": "os_group_id",
+      "value": "Group ID"
+    },
+    {
+      "name": "os_no_announcement",
+      "value": "No announcement yet"
+    },
+    {
+      "name": "os_phone",
+      "value": "Phone"
+    },
+    {
+      "name": "os_email",
+      "value": "Email"
+    },
+    {
+      "name": "os_birthday",
+      "value": "Birthday"
+    },
+    {
+      "name": "os_gender",
+      "value": "Gender"
+    },
+    {
+      "name": "os_gender_male",
+      "value": "Male"
+    },
+    {
+      "name": "os_gender_female",
+      "value": "Female"
+    },
+    {
+      "name": "os_gender_other",
+      "value": "Other"
+    },
+    {
+      "name": "os_shared_media_count",
+      "value": "%s photos · %s videos"
+    },
+    {
+      "name": "os_shared_files_count",
+      "value": "%s files"
+    },
+    {
+      "name": "os_action_failed",
+      "value": "Unable to complete the action. Try again."
+    },
+    {
+      "name": "os_delete_conversation_confirm",
+      "value": "Delete this conversation?"
+    },
+    {
+      "name": "os_call_record",
+      "value": "Call"
+    },
+    {
+      "name": "os_incoming_call",
+      "value": "Incoming call"
+    },
+    {
+      "name": "os_incoming_audio",
+      "value": "Incoming audio call"
+    },
+    {
+      "name": "os_incoming_video",
+      "value": "Incoming video call"
+    },
+    {
+      "name": "os_call_failed",
+      "value": "Unable to start the call. Try again."
+    },
+    {
+      "name": "os_new_message",
+      "value": "New message"
+    },
+    {
+      "name": "os_msg_action_failed",
+      "value": "Couldn't complete the action. Try again."
+    },
+    {
+      "name": "os_msg_attachment",
+      "value": "Attachments"
+    },
+    {
+      "name": "os_msg_call_cancelled",
+      "value": "Cancelled"
+    },
+    {
+      "name": "os_msg_call_declined",
+      "value": "Declined"
+    },
+    {
+      "name": "os_msg_call_ended",
+      "value": "Call ended"
+    },
+    {
+      "name": "os_msg_cannot_send",
+      "value": "You can't send messages in this chat."
+    },
+    {
+      "name": "os_msg_chat_history",
+      "value": "Chat history"
+    },
+    {
+      "name": "os_msg_chat_info",
+      "value": "Chat info"
+    },
+    {
+      "name": "os_msg_contacts",
+      "value": "Contacts"
+    },
+    {
+      "name": "os_msg_copy",
+      "value": "Copy"
+    },
+    {
+      "name": "os_msg_delete_body",
+      "value": "These messages will be removed from your chat history."
+    },
+    {
+      "name": "os_msg_delete_title",
+      "value": "Delete messages?"
+    },
+    {
+      "name": "os_msg_emoji",
+      "value": "Emoji"
+    },
+    {
+      "name": "os_msg_backspace",
+      "value": "Backspace"
+    },
+    {
+      "name": "os_msg_empty_chat",
+      "value": "No messages yet"
+    },
+    {
+      "name": "os_msg_file",
+      "value": "File"
+    },
+    {
+      "name": "os_msg_forward",
+      "value": "Forward"
+    },
+    {
+      "name": "os_msg_forward_merged",
+      "value": "Forward as chat history"
+    },
+    {
+      "name": "os_msg_forward_separately",
+      "value": "Forward separately"
+    },
+    {
+      "name": "os_msg_forward_to",
+      "value": "Forward to"
+    },
+    {
+      "name": "os_msg_hold_record",
+      "value": "Hold to record"
+    },
+    {
+      "name": "os_msg_less_reactions",
+      "value": "Collapse reactions"
+    },
+    {
+      "name": "os_msg_locate",
+      "value": "View in chat"
+    },
+    {
+      "name": "os_msg_location",
+      "value": "Location"
+    },
+    {
+      "name": "os_msg_media_unavailable",
+      "value": "This media is unavailable"
+    },
+    {
+      "name": "os_msg_members_count",
+      "value": "%s members"
+    },
+    {
+      "name": "os_msg_missed_call",
+      "value": "Missed call"
+    },
+    {
+      "name": "os_msg_more_reactions",
+      "value": "More reactions"
+    },
+    {
+      "name": "os_msg_no_files",
+      "value": "No shared files"
+    },
+    {
+      "name": "os_msg_no_media",
+      "value": "No shared photos or videos"
+    },
+    {
+      "name": "os_msg_no_messages",
+      "value": "No messages to display"
+    },
+    {
+      "name": "os_msg_no_results",
+      "value": "No messages found"
+    },
+    {
+      "name": "os_msg_no_saved",
+      "value": "No saved messages"
+    },
+    {
+      "name": "os_msg_no_targets",
+      "value": "No contacts or chats found"
+    },
+    {
+      "name": "os_msg_none_read",
+      "value": "No one has read this message yet"
+    },
+    {
+      "name": "os_msg_none_unread",
+      "value": "Everyone has read this message"
+    },
+    {
+      "name": "os_msg_online",
+      "value": "online"
+    },
+    {
+      "name": "os_msg_open",
+      "value": "Open"
+    },
+    {
+      "name": "os_msg_optional_note",
+      "value": "Add a message (optional)"
+    },
+    {
+      "name": "os_msg_photo",
+      "value": "Photo"
+    },
+    {
+      "name": "os_msg_placeholder",
+      "value": "Sent Message"
+    },
+    {
+      "name": "os_msg_react",
+      "value": "React"
+    },
+    {
+      "name": "os_msg_read_count",
+      "value": "Read (%s)"
+    },
+    {
+      "name": "os_msg_read_receipts",
+      "value": "Read Status"
+    },
+    {
+      "name": "os_msg_recall",
+      "value": "Recall"
+    },
+    {
+      "name": "os_msg_recalled",
+      "value": "A message was recalled"
+    },
+    {
+      "name": "os_msg_recent_chats",
+      "value": "Recent Chats"
+    },
+    {
+      "name": "os_msg_reedit",
+      "value": "Re-edit"
+    },
+    {
+      "name": "os_msg_release_cancel",
+      "value": "Release to cancel"
+    },
+    {
+      "name": "os_msg_remove_saved",
+      "value": "Remove from Favorites?"
+    },
+    {
+      "name": "os_msg_remove_saved_body",
+      "value": "This message will be removed from Favorites."
+    },
+    {
+      "name": "os_msg_reply",
+      "value": "Reply"
+    },
+    {
+      "name": "os_msg_reply_unavailable",
+      "value": "Original message is unavailable"
+    },
+    {
+      "name": "os_msg_retry",
+      "value": "Retry"
+    },
+    {
+      "name": "os_msg_save",
+      "value": "Save"
+    },
+    {
+      "name": "os_msg_saved_items",
+      "value": "Favorites"
+    },
+    {
+      "name": "os_msg_saved_message",
+      "value": "Saved message"
+    },
+    {
+      "name": "os_msg_saved_unavailable",
+      "value": "This saved message is unavailable"
+    },
+    {
+      "name": "os_msg_search",
+      "value": "Search messages"
+    },
+    {
+      "name": "os_msg_search_hint",
+      "value": "Search text in this chat"
+    },
+    {
+      "name": "os_msg_search_people",
+      "value": "Search contacts and chats"
+    },
+    {
+      "name": "os_msg_search_placeholder",
+      "value": "Search messages"
+    },
+    {
+      "name": "os_msg_search_tab_messages",
+      "value": "Messages"
+    },
+    {
+      "name": "os_msg_search_tab_files",
+      "value": "Documents"
+    },
+    {
+      "name": "os_msg_search_tab_media",
+      "value": "Photos/Videos"
+    },
+    {
+      "name": "os_msg_search_empty",
+      "value": "Search Messages"
+    },
+    {
+      "name": "os_msg_select",
+      "value": "Select"
+    },
+    {
+      "name": "os_msg_selected_count",
+      "value": "%s selected"
+    },
+    {
+      "name": "os_msg_send",
+      "value": "Send"
+    },
+    {
+      "name": "os_msg_sent",
+      "value": "Sent"
+    },
+    {
+      "name": "os_msg_share",
+      "value": "Share"
+    },
+    {
+      "name": "os_msg_shared_files",
+      "value": "Shared files"
+    },
+    {
+      "name": "os_msg_shared_media",
+      "value": "Shared media"
+    },
+    {
+      "name": "os_msg_slide_cancel",
+      "value": "Slide up to cancel · Release to send"
+    },
+    {
+      "name": "os_msg_typing",
+      "value": "typing…"
+    },
+    {
+      "name": "os_msg_unread_count",
+      "value": "Unread (%s)"
+    },
+    {
+      "name": "os_msg_unsupported",
+      "value": "Unsupported message"
+    },
+    {
+      "name": "os_msg_video",
+      "value": "Video"
+    },
+    {
+      "name": "os_msg_video_call",
+      "value": "Video call"
+    },
+    {
+      "name": "os_msg_voice",
+      "value": "Voice message"
+    },
+    {
+      "name": "os_msg_voice_call",
+      "value": "Voice call"
+    },
+    {
+      "name": "os_msg_you_recalled",
+      "value": "You recalled a message"
+    },
+    {
+      "name": "os_operation_failed",
+      "value": "Unable to complete. Please try again."
+    },
+    {
+      "name": "os_operation_succeeded",
+      "value": "Done"
+    },
+    {
+      "name": "os_permission_denied",
+      "value": "You do not have permission for this action."
+    },
+    {
+      "name": "os_no_user_found",
+      "value": "No matching account found"
+    },
+    {
+      "name": "os_members_failed",
+      "value": "Unable to invite %s members"
+    },
+    {
+      "name": "os_msg_search_members",
+      "value": "Search members"
+    },
+    {
+      "name": "os_msg_mention_all",
+      "value": "All"
+    },
+    {
+      "name": "os_msg_reapply_friend",
+      "value": "Send friend request"
+    },
+    {
+      "name": "os_msg_merge_failed",
+      "value": "Couldn't load chat history"
+    },
+    {
+      "name": "os_msg_call_busy",
+      "value": "Busy"
+    },
+    {
+      "name": "os_msg_receipts_unavailable",
+      "value": "Read receipts are unavailable"
+    },
+    {
+      "name": "os_msg_save_album",
+      "value": "Save to Photos"
+    },
+    {
+      "name": "os_msg_saved_album",
+      "value": "Saved to Photos"
+    },
+    {
+      "name": "os_msg_save_album_failed",
+      "value": "Couldn't save to Photos"
+    },
+    {
+      "name": "os_msg_voice_history",
+      "value": "[Voice message] %s seconds"
+    },
+    {
+      "name": "os_links",
+      "value": "Links"
+    },
+    {
+      "name": "os_groups_in_common",
+      "value": "Group in Common"
+    },
+    {
+      "name": "os_no_common_groups",
+      "value": "Shared groups are not available"
+    },
+    {
+      "name": "os_customise_chat",
+      "value": "Customise chat"
+    },
+    {
+      "name": "os_wallpaper_chat_colour",
+      "value": "Wallpaper · chat colour"
+    },
+    {
+      "name": "os_unavailable_content",
+      "value": "No content available"
+    },
+    {
+      "name": "os_block_contact",
+      "value": "Block %s"
+    },
+    {
+      "name": "os_feature_unavailable",
+      "value": "Not available yet"
+    },
+    {
+      "name": "os_audio",
+      "value": "Audio"
+    },
+    {
+      "name": "os_channels",
+      "value": "Channels"
+    },
+    {
+      "name": "os_recent",
+      "value": "Recent"
+    },
+    {
+      "name": "os_friend_section",
+      "value": "Friend"
+    },
+    {
+      "name": "os_discussion",
+      "value": "Discussion"
+    },
+    {
+      "name": "os_discussion_group",
+      "value": "New Discussion"
+    },
+    {
+      "name": "os_advanced_group",
+      "value": "Advanced Group"
+    },
+    {
+      "name": "os_no_channels",
+      "value": "No channels available"
+    },
+    {
+      "name": "os_msg_replying_to",
+      "value": "Replying to %s"
+    },
+    {
+      "name": "os_msg_recents",
+      "value": "Recents"
+    },
+    {
+      "name": "os_msg_all_emojis",
+      "value": "All Emojis"
+    },
+    {
+      "name": "os_msg_shoot",
+      "value": "Shoot"
+    },
+    {
+      "name": "os_msg_finger_guessing",
+      "value": "Finger Guessing"
+    },
+    {
+      "name": "os_msg_notification",
+      "value": "Notification"
+    },
+    {
+      "name": "os_msg_expand_images",
+      "value": "Expand %s"
+    },
+    {
+      "name": "os_msg_mark",
+      "value": "Mark"
+    },
+    {
+      "name": "os_msg_memoji",
+      "value": "Memoji"
+    },
+    {
+      "name": "os_msg_ui_unavailable",
+      "value": "Not available yet"
+    },
+    {
+      "name": "os_stickers",
+      "value": "Stickers"
+    },
+    {
+      "name": "os_favourites",
+      "value": "Favourite"
+    },
+    {
+      "name": "os_msg_unsend",
+      "value": "Unsend"
+    },
+    {
+      "name": "os_msg_recall_title",
+      "value": "Recall Message"
+    },
+    {
+      "name": "os_msg_recall_confirm",
+      "value": "Are you sure you want to recall this message?"
+    },
+    {
+      "name": "os_msg_favorite",
+      "value": "Favorite"
+    },
+    {
+      "name": "os_msg_take_video",
+      "value": "Record video"
+    },
+    {
+      "name": "os_shared_media_count_one_one",
+      "value": "%s photo · %s video"
+    },
+    {
+      "name": "os_shared_media_count_one_many",
+      "value": "%s photo · %s videos"
+    },
+    {
+      "name": "os_shared_media_count_many_one",
+      "value": "%s photos · %s video"
+    },
+    {
+      "name": "os_shared_files_count_one",
+      "value": "%s file"
+    },
+    {
+      "name": "os_msg_tool_video_call",
+      "value": "Video\nCall"
+    },
+    {
+      "name": "os_msg_tool_finger_guessing",
+      "value": "Finger\nGuessing"
+    },
+    {
+      "name": "os_team_settings",
+      "value": "Setting"
+    },
+    {
+      "name": "os_team_my_settings",
+      "value": "My Setting"
+    },
+    {
+      "name": "os_team_permission",
+      "value": "Permission"
+    },
+    {
+      "name": "os_team_history",
+      "value": "History"
+    },
+    {
+      "name": "os_team_selected",
+      "value": "Selected %s"
+    },
+    {
+      "name": "os_team_avatar_text",
+      "value": "Enter avatar text"
+    },
+    {
+      "name": "os_team_select_icon",
+      "value": "Select Icon"
+    },
+    {
+      "name": "os_team_change_avatar",
+      "value": "Change Avatar"
+    },
+    {
+      "name": "os_team_avatar",
+      "value": "Avatar"
+    },
+    {
+      "name": "os_team_shoot",
+      "value": "Take Photo"
+    },
+    {
+      "name": "os_team_album",
+      "value": "Album"
+    },
+    {
+      "name": "os_team_invite_members",
+      "value": "Invite New Members"
+    },
+    {
+      "name": "os_team_add",
+      "value": "Add"
+    },
+    {
+      "name": "os_team_pin_chat",
+      "value": "Pin Chat"
+    },
+    {
+      "name": "os_msg_keyboard",
+      "value": "Keyboard"
+    },
+    {
+      "name": "os_search_group",
+      "value": "Search Group"
+    },
+    {
+      "name": "os_expired",
+      "value": "Expired"
+    },
+    {
+      "name": "os_added",
+      "value": "Added"
+    },
+    {
+      "name": "os_group_unavailable",
+      "value": "This group is no longer available"
+    },
+    {
+      "name": "os_close",
+      "value": "Close"
+    },
+    {
+      "name": "os_guess_rock",
+      "value": "Rock"
+    },
+    {
+      "name": "os_guess_scissors",
+      "value": "Scissors"
+    },
+    {
+      "name": "os_guess_paper",
+      "value": "Paper"
+    },
+    {
+      "name": "os_notice_you",
+      "value": "You"
+    },
+    {
+      "name": "os_notice_member",
+      "value": "A member"
+    },
+    {
+      "name": "os_notice_message",
+      "value": "System message"
+    },
+    {
+      "name": "os_notice_group_updated",
+      "value": "%1$s updated the group"
+    },
+    {
+      "name": "os_notice_invited",
+      "value": "%1$s invited %2$s to the group"
+    },
+    {
+      "name": "os_notice_removed",
+      "value": "Removed from the group: %1$s"
+    },
+    {
+      "name": "os_notice_left",
+      "value": "%1$s left the group"
+    },
+    {
+      "name": "os_notice_disbanded",
+      "value": "%1$s disbanded the group"
+    },
+    {
+      "name": "os_notice_transferred",
+      "value": "%1$s transferred group ownership to %2$s"
+    },
+    {
+      "name": "os_notice_joined",
+      "value": "%1$s joined the group"
+    },
+    {
+      "name": "os_notice_admin_added",
+      "value": "New administrators: %1$s"
+    },
+    {
+      "name": "os_notice_admin_removed",
+      "value": "Administrator access removed: %1$s"
+    },
+    {
+      "name": "os_notice_member_muted",
+      "value": "Muted: %1$s"
+    },
+    {
+      "name": "os_notice_member_unmuted",
+      "value": "Unmuted: %1$s"
+    },
+    {
+      "name": "os_notice_member_updated",
+      "value": "Chat permissions for %1$s were updated"
+    },
+    {
+      "name": "os_notice_group_name",
+      "value": "%1$s changed the group name to %2$s"
+    },
+    {
+      "name": "os_notice_announcement",
+      "value": "%1$s updated the group announcement"
+    },
+    {
+      "name": "os_notice_intro",
+      "value": "%1$s updated the group description"
+    },
+    {
+      "name": "os_notice_avatar",
+      "value": "%1$s changed the group photo"
+    },
+    {
+      "name": "os_notice_invite_all",
+      "value": "%1$s allowed everyone to invite members"
+    },
+    {
+      "name": "os_notice_invite_admin",
+      "value": "%1$s allowed only administrators to invite members"
+    },
+    {
+      "name": "os_notice_edit_all",
+      "value": "%1$s allowed everyone to edit group information"
+    },
+    {
+      "name": "os_notice_edit_admin",
+      "value": "%1$s allowed only administrators to edit group information"
+    },
+    {
+      "name": "os_notice_mute_all",
+      "value": "Group members were muted"
+    },
+    {
+      "name": "os_notice_unmute_all",
+      "value": "Group members were unmuted"
+    },
+    {
+      "name": "os_notice_consent_on",
+      "value": "%1$s enabled invitation confirmation"
+    },
+    {
+      "name": "os_notice_consent_off",
+      "value": "%1$s disabled invitation confirmation"
+    },
+    {
+      "name": "os_notice_approval_off",
+      "value": "%1$s allowed joining without approval"
+    },
+    {
+      "name": "os_notice_approval_on",
+      "value": "%1$s enabled approval for joining"
+    },
+    {
+      "name": "os_notice_at_all",
+      "value": "%1$s allowed everyone to mention all members"
+    },
+    {
+      "name": "os_notice_at_admin",
+      "value": "%1$s allowed only administrators to mention all members"
+    },
+    {
+      "name": "os_notice_pinned",
+      "value": "%1$s pinned a message"
+    },
+    {
+      "name": "os_notice_unpinned",
+      "value": "%1$s unpinned a message"
+    },
+    {
+      "name": "os_notice_pin_all",
+      "value": "%1$s allowed everyone to pin messages"
+    },
+    {
+      "name": "os_notice_pin_admin",
+      "value": "%1$s allowed only administrators to pin messages"
+    },
+    {
+      "name": "os_search_user",
+      "value": "Search User"
+    },
+    {
+      "name": "os_no_group_found",
+      "value": "No matching group found"
+    },
+    {
+      "name": "os_clear_search",
+      "value": "Clear search"
+    },
+    {
+      "name": "os_leave_discussion",
+      "value": "Leave Discussion Group"
+    },
+    {
+      "name": "os_leave_discussion_confirm",
+      "value": "Leave this discussion group?"
+    },
+    {
+      "name": "os_clear_verification",
+      "value": "Clear"
+    },
+    {
+      "name": "os_clear_verification_confirm",
+      "value": "Clear the verification messages in this tab?"
+    },
+    {
+      "name": "os_select_contacts",
+      "value": "Select Contacts"
+    },
+    {
+      "name": "os_select_contacts_count",
+      "value": "Select Contacts (%s)"
+    },
+    {
+      "name": "os_add_contacts",
+      "value": "Add Contacts"
+    },
+    {
+      "name": "os_msg_pinned_message",
+      "value": "Marked message"
+    },
+    {
+      "name": "os_msg_pinned_by",
+      "value": "%s Marked"
+    },
+    {
+      "name": "os_msg_unpin",
+      "value": "Unmark"
+    },
+    {
+      "name": "os_msg_pin_unavailable",
+      "value": "Message unavailable"
+    },
+    {
+      "name": "os_msg_forward_note",
+      "value": "Write a message"
+    },
+    {
+      "name": "os_msg_tool_call",
+      "value": "Call"
+    },
+    {
+      "name": "os_team_mark",
+      "value": "Mark"
+    },
+    {
+      "name": "os_chat_settings",
+      "value": "Chat Settings"
+    },
+    {
+      "name": "os_msg_pinned_messages",
+      "value": "Mark"
+    },
+    {
+      "name": "os_msg_no_pins",
+      "value": "No marked messages"
+    },
+    {
+      "name": "os_msg_view_in_chat",
+      "value": "View in chat"
+    },
+    {
+      "name": "os_msg_pinned_title",
+      "value": "Mark"
+    },
+    {
+      "name": "os_refresh",
+      "value": "Refresh"
+    },
+    {
+      "name": "os_group_exit_notice",
+      "value": "You have been removed from the group chat or the group chat has been dissolved."
+    },
+    {
+      "name": "os_delete_chat_title",
+      "value": "Delete Chat"
+    },
+    {
+      "name": "os_delete_chat_message",
+      "value": "Are you sure you want to delete the chat with %s?"
+    },
+    {
+      "name": "os_search_people",
+      "value": "Search People"
+    },
+    {
+      "name": "os_search_result_id",
+      "value": "ID: %s"
+    },
+    {
+      "name": "os_search_result_group_id",
+      "value": "Group ID: %s"
+    },
+    {
+      "name": "os_request",
+      "value": "Request"
+    },
+    {
+      "name": "os_contact_entry_new_label",
+      "value": "New Contacts"
+    },
+    {
+      "name": "os_contact_entry_group_label",
+      "value": "My Groups"
+    },
+    {
+      "name": "os_contact_entry_blocked_label",
+      "value": "Blocked"
+    },
+    {
+      "name": "os_contact_entry_verification_label",
+      "value": "Verify Messages"
+    },
+    {
+      "name": "os_profile_basic_information",
+      "value": "Basic Information"
+    },
+    {
+      "name": "os_profile_more_action",
+      "value": "More action"
+    },
+    {
+      "name": "os_profile_pinned_messages",
+      "value": "Mark"
+    },
+    {
+      "name": "os_join_group_request",
+      "value": "Join Group Request"
+    },
+    {
+      "name": "os_group_owner",
+      "value": "Group Owner"
+    },
+    {
+      "name": "os_profile_block_person",
+      "value": "Block %s ?"
+    },
+    {
+      "name": "os_mobile",
+      "value": "Mobile"
+    },
+    {
+      "name": "os_copied",
+      "value": "Copied"
+    },
+    {
+      "name": "os_msg_forwarded",
+      "value": "Forwarded"
+    },
+    {
+      "name": "os_msg_favorited",
+      "value": "Favorited"
+    },
+    {
+      "name": "os_forward_friends",
+      "value": "Friends"
+    },
+    {
+      "name": "os_mentioned_you",
+      "value": "Mentioned you"
+    },
+    {
+      "name": "os_profile_pinned_count",
+      "value": "%1$s marked"
+    },
+    {
+      "name": "os_notify_system_settings",
+      "value": "System notification settings"
+    },
+    {
+      "name": "os_video_play",
+      "value": "Play"
+    },
+    {
+      "name": "os_video_pause",
+      "value": "Pause"
+    },
+    {
+      "name": "os_msg_sending",
+      "value": "Sending"
+    },
+    {
+      "name": "os_conversation_notification",
+      "value": "Notification message"
+    },
+    {
+      "name": "os_conversation_tip",
+      "value": "Tip message"
+    },
+    {
+      "name": "os_group_owner_role",
+      "value": "Owner"
+    },
+    {
+      "name": "os_group_admin_role",
+      "value": "Admin"
+    },
+    {
+      "name": "os_team_add_member_count",
+      "value": "Add Member %s"
+    },
+    {
+      "name": "os_create_group_chat",
+      "value": "Create Group Chat"
+    },
+    {
+      "name": "os_create_selected_members",
+      "value": "Selected Member %s"
+    },
+    {
+      "name": "os_create_group_name_optional",
+      "value": "Group Name (Optional)"
+    },
+    {
+      "name": "os_create_members_count",
+      "value": "Members %s"
+    }
+  ]
+}

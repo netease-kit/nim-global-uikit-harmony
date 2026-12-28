@@ -1,0 +1,29 @@
+{
+  "routerMap": [
+    {
+      "name": "OsAppearance",
+      "pageSourceFile": "src/main/ets/pages/SettingsPages.ets",
+      "buildFunction": "AppearanceBuilder"
+    },
+    {
+      "name": "OsLanguage",
+      "pageSourceFile": "src/main/ets/pages/SettingsPages.ets",
+      "buildFunction": "LanguageBuilder"
+    },
+    {
+      "name": "OsNotifications",
+      "pageSourceFile": "src/main/ets/pages/SettingsPages.ets",
+      "buildFunction": "NotificationsBuilder"
+    },
+    {
+      "name": "OsAbout",
+      "pageSourceFile": "src/main/ets/pages/SettingsPages.ets",
+      "buildFunction": "AboutBuilder"
+    },
+    {
+      "name": "OsAboutWeb",
+      "pageSourceFile": "src/main/ets/pages/AboutWebPage.ets",
+      "buildFunction": "AboutWebBuilder"
+    }
+  ]
+}

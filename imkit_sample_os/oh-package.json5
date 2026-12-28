@@ -1,0 +1,17 @@
+{
+  "name": "@nimkit-overseas/imkit_sample_os",
+  "version": "1.0.0",
+  "description": "CommsEase 海外简化版应用",
+  "main": "",
+  "license": "MIT",
+  "dependencies": {
+    "@nimkit-overseas/chat_core_os": "file:../chat_core_os",
+    "@nimkit-overseas/conversation_ui_os": "file:../conversation_ui_os",
+    "@nimkit-overseas/contact_ui_os": "file:../contact_ui_os",
+    "@nimkit-overseas/message_ui_os": "file:../message_ui_os",
+    "@nimsdk/base": "10.11.15",
+    "@yunxin/callkit": "4.0.2",
+    "@yunxin/callkit_ui": "4.0.3",
+    "@nertc/nertc_sdk": "5.9.11"
+  }
+}
