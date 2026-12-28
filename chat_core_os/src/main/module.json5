@@ -1,0 +1,10 @@
+{
+  "module": {
+    "name": "chat_core_os",
+    "type": "har",
+    "deviceTypes": [
+      "phone",
+      "tablet"
+    ]
+  }
+}

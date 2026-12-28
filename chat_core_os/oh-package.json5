@@ -1,0 +1,19 @@
+{
+  "name": "@nimkit-overseas/chat_core_os",
+  "version": "1.0.0",
+  "description": "NovaChat 公共资源与基础契约",
+  "main": "Index.ets",
+  "license": "MIT",
+  "dependencies": {
+    "@nimsdk/base": "10.11.15",
+    "@nimsdk/nim": "10.11.15",
+    "@nimsdk/message": "10.11.15",
+    "@nimsdk/conversation": "10.11.15",
+    "@nimsdk/localconversation": "10.11.15",
+    "@nimsdk/user": "10.11.15",
+    "@nimsdk/friend": "10.11.15",
+    "@nimsdk/team": "10.11.15",
+    "@nimsdk/search": "10.11.15",
+    "@nimsdk/signalling": "10.11.15"
+  }
+}

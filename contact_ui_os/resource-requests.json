@@ -1,0 +1,512 @@
+[
+  {
+    "key": "os_more",
+    "en": "More",
+    "ar": "المزيد",
+    "zh": "更多"
+  },
+  {
+    "key": "os_confirm",
+    "en": "Confirm",
+    "ar": "تأكيد",
+    "zh": "确认"
+  },
+  {
+    "key": "os_delete_friend",
+    "en": "Delete friend",
+    "ar": "حذف صديق",
+    "zh": "删除好友"
+  },
+  {
+    "key": "os_delete_friend_confirm",
+    "en": "Delete this friend from your contacts?",
+    "ar": "هل تريد حذف هذا الصديق من جهات اتصالك؟",
+    "zh": "确定将此好友从联系人中删除？"
+  },
+  {
+    "key": "os_request_message",
+    "en": "Request message",
+    "ar": "رسالة الطلب",
+    "zh": "申请消息"
+  },
+  {
+    "key": "os_remark",
+    "en": "Remark",
+    "ar": "ملاحظة",
+    "zh": "备注"
+  },
+  {
+    "key": "os_unblock",
+    "en": "Unblock",
+    "ar": "إلغاء الحظر",
+    "zh": "解除黑名单"
+  },
+  {
+    "key": "os_block",
+    "en": "Block",
+    "ar": "حظر",
+    "zh": "加入黑名单"
+  },
+  {
+    "key": "os_block_confirm",
+    "en": "Block this contact?",
+    "ar": "هل تريد حظر جهة الاتصال هذه؟",
+    "zh": "确定将此联系人加入黑名单？"
+  },
+  {
+    "key": "os_unblock_confirm",
+    "en": "Unblock this contact?",
+    "ar": "هل تريد إلغاء حظر جهة الاتصال هذه؟",
+    "zh": "确定解除此联系人的黑名单？"
+  },
+  {
+    "key": "os_block_list",
+    "en": "Blocked contacts",
+    "ar": "جهات الاتصال المحظورة",
+    "zh": "黑名单"
+  },
+  {
+    "key": "os_my_profile",
+    "en": "My profile",
+    "ar": "ملفي الشخصي",
+    "zh": "我的资料"
+  },
+  {
+    "key": "os_name",
+    "en": "Name",
+    "ar": "الاسم",
+    "zh": "昵称"
+  },
+  {
+    "key": "os_signature",
+    "en": "About",
+    "ar": "نبذة",
+    "zh": "签名"
+  },
+  {
+    "key": "os_decline",
+    "en": "Decline",
+    "ar": "رفض",
+    "zh": "拒绝"
+  },
+  {
+    "key": "os_accept",
+    "en": "Accept",
+    "ar": "قبول",
+    "zh": "接受"
+  },
+  {
+    "key": "os_accepted",
+    "en": "Accepted",
+    "ar": "تم القبول",
+    "zh": "已接受"
+  },
+  {
+    "key": "os_declined",
+    "en": "Declined",
+    "ar": "تم الرفض",
+    "zh": "已拒绝"
+  },
+  {
+    "key": "os_pending",
+    "en": "Pending",
+    "ar": "قيد الانتظار",
+    "zh": "待处理"
+  },
+  {
+    "key": "os_processed",
+    "en": "Processed",
+    "ar": "تمت المعالجة",
+    "zh": "已处理"
+  },
+  {
+    "key": "os_no_requests",
+    "en": "No requests yet",
+    "ar": "لا توجد طلبات بعد",
+    "zh": "暂无申请"
+  },
+  {
+    "key": "os_account_id",
+    "en": "Account ID",
+    "ar": "معرّف الحساب",
+    "zh": "账号 ID"
+  },
+  {
+    "key": "os_no_blocked",
+    "en": "No blocked contacts",
+    "ar": "لا توجد جهات اتصال محظورة",
+    "zh": "暂无黑名单联系人"
+  },
+  {
+    "key": "os_my_groups",
+    "en": "My groups",
+    "ar": "مجموعاتي",
+    "zh": "我的群聊"
+  },
+  {
+    "key": "os_add_members",
+    "en": "Add members",
+    "ar": "إضافة أعضاء",
+    "zh": "添加成员"
+  },
+  {
+    "key": "os_members",
+    "en": "Members",
+    "ar": "الأعضاء",
+    "zh": "群成员"
+  },
+  {
+    "key": "os_managers",
+    "en": "Group administrators",
+    "ar": "مشرفو المجموعة",
+    "zh": "群管理员"
+  },
+  {
+    "key": "os_group_permissions",
+    "en": "Group permissions",
+    "ar": "أذونات المجموعة",
+    "zh": "群权限"
+  },
+  {
+    "key": "os_transfer_owner",
+    "en": "Transfer ownership",
+    "ar": "نقل الملكية",
+    "zh": "转让群主"
+  },
+  {
+    "key": "os_transfer_owner_confirm",
+    "en": "Transfer this group to the selected member?",
+    "ar": "هل تريد نقل ملكية المجموعة إلى العضو المحدد؟",
+    "zh": "确定将群主转让给所选成员？"
+  },
+  {
+    "key": "os_member_info",
+    "en": "Member info",
+    "ar": "معلومات العضو",
+    "zh": "群成员资料"
+  },
+  {
+    "key": "os_find_group",
+    "en": "Find group",
+    "ar": "البحث عن مجموعة",
+    "zh": "查找群聊"
+  },
+  {
+    "key": "os_announcement",
+    "en": "Group announcement",
+    "ar": "إعلان المجموعة",
+    "zh": "群公告"
+  },
+  {
+    "key": "os_group_name",
+    "en": "Group name",
+    "ar": "اسم المجموعة",
+    "zh": "群名称"
+  },
+  {
+    "key": "os_group_intro",
+    "en": "Group description",
+    "ar": "وصف المجموعة",
+    "zh": "群简介"
+  },
+  {
+    "key": "os_my_group_nick",
+    "en": "My group nickname",
+    "ar": "لقبي في المجموعة",
+    "zh": "我的群昵称"
+  },
+  {
+    "key": "os_group_info",
+    "en": "Group info",
+    "ar": "معلومات المجموعة",
+    "zh": "群资料"
+  },
+  {
+    "key": "os_owner",
+    "en": "Owner",
+    "ar": "المالك",
+    "zh": "群主"
+  },
+  {
+    "key": "os_manager",
+    "en": "Administrator",
+    "ar": "مشرف",
+    "zh": "管理员"
+  },
+  {
+    "key": "os_member_muted",
+    "en": "Muted",
+    "ar": "مكتوم",
+    "zh": "已禁言"
+  },
+  {
+    "key": "os_member_count",
+    "en": "%d members",
+    "ar": "%d أعضاء",
+    "zh": "%d 位成员"
+  },
+  {
+    "key": "os_group_avatar",
+    "en": "Group photo",
+    "ar": "صورة المجموعة",
+    "zh": "群头像"
+  },
+  {
+    "key": "os_mute_group",
+    "en": "Mute group members",
+    "ar": "كتم أعضاء المجموعة",
+    "zh": "群禁言"
+  },
+  {
+    "key": "os_unmute_group",
+    "en": "Unmute group members",
+    "ar": "إلغاء كتم أعضاء المجموعة",
+    "zh": "取消群禁言"
+  },
+  {
+    "key": "os_dismiss_group",
+    "en": "Disband group",
+    "ar": "حل المجموعة",
+    "zh": "解散群聊"
+  },
+  {
+    "key": "os_dismiss_group_confirm",
+    "en": "Disband this group for all members?",
+    "ar": "هل تريد حل هذه المجموعة لجميع الأعضاء؟",
+    "zh": "确定为所有成员解散此群聊？"
+  },
+  {
+    "key": "os_leave_group",
+    "en": "Leave group",
+    "ar": "مغادرة المجموعة",
+    "zh": "退出群聊"
+  },
+  {
+    "key": "os_leave_group_confirm",
+    "en": "Leave this group?",
+    "ar": "هل تريد مغادرة هذه المجموعة؟",
+    "zh": "确定退出此群聊？"
+  },
+  {
+    "key": "os_remove_manager",
+    "en": "Remove administrator",
+    "ar": "إزالة المشرف",
+    "zh": "取消管理员"
+  },
+  {
+    "key": "os_set_manager",
+    "en": "Make administrator",
+    "ar": "تعيين مشرف",
+    "zh": "设为管理员"
+  },
+  {
+    "key": "os_no_members",
+    "en": "No members found",
+    "ar": "لم يتم العثور على أعضاء",
+    "zh": "暂无成员"
+  },
+  {
+    "key": "os_unmute_member",
+    "en": "Unmute member",
+    "ar": "إلغاء كتم العضو",
+    "zh": "取消成员禁言"
+  },
+  {
+    "key": "os_mute_member",
+    "en": "Mute member",
+    "ar": "كتم العضو",
+    "zh": "禁言成员"
+  },
+  {
+    "key": "os_remove_member",
+    "en": "Remove member",
+    "ar": "إزالة العضو",
+    "zh": "移除成员"
+  },
+  {
+    "key": "os_remove_member_confirm",
+    "en": "Remove this member from the group?",
+    "ar": "هل تريد إزالة هذا العضو من المجموعة؟",
+    "zh": "确定将此成员移出群聊？"
+  },
+  {
+    "key": "os_join_permission",
+    "en": "Joining the group",
+    "ar": "الانضمام إلى المجموعة",
+    "zh": "入群方式"
+  },
+  {
+    "key": "os_join_freely",
+    "en": "Anyone can join",
+    "ar": "يمكن لأي شخص الانضمام",
+    "zh": "自由加入"
+  },
+  {
+    "key": "os_join_approval",
+    "en": "Require approval",
+    "ar": "يتطلب الموافقة",
+    "zh": "需申请审核"
+  },
+  {
+    "key": "os_invite_only",
+    "en": "Invitation only",
+    "ar": "بالدعوة فقط",
+    "zh": "仅限邀请"
+  },
+  {
+    "key": "os_invite_permission",
+    "en": "Who can invite members",
+    "ar": "من يمكنه دعوة الأعضاء",
+    "zh": "谁可以邀请成员"
+  },
+  {
+    "key": "os_admins_only",
+    "en": "Owner and administrators",
+    "ar": "المالك والمشرفون",
+    "zh": "群主和管理员"
+  },
+  {
+    "key": "os_all_members",
+    "en": "All members",
+    "ar": "جميع الأعضاء",
+    "zh": "所有成员"
+  },
+  {
+    "key": "os_edit_permission",
+    "en": "Who can edit group info",
+    "ar": "من يمكنه تعديل معلومات المجموعة",
+    "zh": "谁可以修改群资料"
+  },
+  {
+    "key": "os_invitation_approval",
+    "en": "Invitation acceptance",
+    "ar": "قبول الدعوة",
+    "zh": "被邀请人确认"
+  },
+  {
+    "key": "os_approval_required",
+    "en": "Acceptance required",
+    "ar": "يتطلب القبول",
+    "zh": "需要确认"
+  },
+  {
+    "key": "os_approval_not_required",
+    "en": "Join directly",
+    "ar": "الانضمام مباشرة",
+    "zh": "直接加入"
+  },
+  {
+    "key": "os_open_group",
+    "en": "Open group",
+    "ar": "فتح المجموعة",
+    "zh": "打开群聊"
+  },
+  {
+    "key": "os_join_group",
+    "en": "Join group",
+    "ar": "الانضمام إلى المجموعة",
+    "zh": "申请入群"
+  },
+  {
+    "key": "os_no_groups",
+    "en": "No groups yet",
+    "ar": "لا توجد مجموعات بعد",
+    "zh": "暂无群聊"
+  },
+  {
+    "key": "os_group_id",
+    "en": "Group ID",
+    "ar": "معرّف المجموعة",
+    "zh": "群 ID"
+  },
+  {
+    "key": "os_no_announcement",
+    "en": "No announcement yet",
+    "ar": "لا يوجد إعلان بعد",
+    "zh": "暂无群公告"
+  },
+  {
+    "key": "os_phone",
+    "en": "Phone",
+    "ar": "الهاتف",
+    "zh": "手机号"
+  },
+  {
+    "key": "os_email",
+    "en": "Email",
+    "ar": "البريد الإلكتروني",
+    "zh": "邮箱"
+  },
+  {
+    "key": "os_birthday",
+    "en": "Birthday",
+    "ar": "تاريخ الميلاد",
+    "zh": "生日"
+  },
+  {
+    "key": "os_gender",
+    "en": "Gender",
+    "ar": "الجنس",
+    "zh": "性别"
+  },
+  {
+    "key": "os_gender_male",
+    "en": "Male",
+    "ar": "ذكر",
+    "zh": "男"
+  },
+  {
+    "key": "os_gender_female",
+    "en": "Female",
+    "ar": "أنثى",
+    "zh": "女"
+  },
+  {
+    "key": "os_gender_other",
+    "en": "Other",
+    "ar": "آخر",
+    "zh": "其他"
+  },
+  {
+    "key": "os_shared_media_count",
+    "en": "%d photos · %d videos",
+    "ar": "%d صور · %d فيديوهات",
+    "zh": "%d 张照片 · %d 个视频"
+  },
+  {
+    "key": "os_shared_files_count",
+    "en": "%d files",
+    "ar": "%d ملفات",
+    "zh": "%d 个文件"
+  },
+  {
+    "key": "os_operation_failed",
+    "en": "Unable to complete. Please try again.",
+    "ar": "تعذر إكمال العملية. يرجى المحاولة مرة أخرى.",
+    "zh": "操作失败，请重试。"
+  },
+  {
+    "key": "os_operation_succeeded",
+    "en": "Done",
+    "ar": "تم",
+    "zh": "操作成功"
+  },
+  {
+    "key": "os_permission_denied",
+    "en": "You do not have permission for this action.",
+    "ar": "ليست لديك صلاحية لتنفيذ هذا الإجراء.",
+    "zh": "暂无此操作权限。"
+  },
+  {
+    "key": "os_no_user_found",
+    "en": "No matching account found",
+    "ar": "لم يتم العثور على حساب مطابق",
+    "zh": "未找到此账号"
+  },
+  {
+    "key": "os_members_failed",
+    "en": "Unable to invite %d members",
+    "ar": "تعذرت دعوة %d أعضاء",
+    "zh": "%d 位成员邀请失败"
+  }
+]

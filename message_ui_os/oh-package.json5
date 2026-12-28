@@ -1,0 +1,11 @@
+{
+  "name": "@nimkit-overseas/message_ui_os",
+  "version": "1.0.0",
+  "description": "NovaChat message_ui_os",
+  "main": "Index.ets",
+  "license": "MIT",
+  "dependencies": {
+    "@nimkit-overseas/chat_core_os": "file:../chat_core_os",
+    "@nimsdk/base": "10.11.15"
+  }
+}

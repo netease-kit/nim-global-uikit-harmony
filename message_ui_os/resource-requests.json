@@ -1,0 +1,518 @@
+[
+  {
+    "key": "os_msg_action_failed",
+    "en": "Couldn't complete the action. Try again.",
+    "ar": "تعذر إكمال الإجراء. حاول مرة أخرى.",
+    "zh": "操作失败，请重试。"
+  },
+  {
+    "key": "os_msg_attachment",
+    "en": "Attachments",
+    "ar": "المرفقات",
+    "zh": "附件"
+  },
+  {
+    "key": "os_msg_call_cancelled",
+    "en": "Cancelled",
+    "ar": "ملغاة",
+    "zh": "已取消"
+  },
+  {
+    "key": "os_msg_call_declined",
+    "en": "Declined",
+    "ar": "مرفوضة",
+    "zh": "已拒绝"
+  },
+  {
+    "key": "os_msg_call_ended",
+    "en": "Call ended",
+    "ar": "انتهت المكالمة",
+    "zh": "通话结束"
+  },
+  {
+    "key": "os_msg_cannot_send",
+    "en": "You can't send messages in this chat.",
+    "ar": "لا يمكنك إرسال رسائل في هذه المحادثة.",
+    "zh": "当前会话无法发送消息"
+  },
+  {
+    "key": "os_msg_chat_history",
+    "en": "Chat history",
+    "ar": "سجل المحادثة",
+    "zh": "聊天记录"
+  },
+  {
+    "key": "os_msg_chat_info",
+    "en": "Chat info",
+    "ar": "معلومات المحادثة",
+    "zh": "聊天信息"
+  },
+  {
+    "key": "os_msg_contacts",
+    "en": "Contacts",
+    "ar": "جهات الاتصال",
+    "zh": "联系人"
+  },
+  {
+    "key": "os_msg_copy",
+    "en": "Copy",
+    "ar": "نسخ",
+    "zh": "复制"
+  },
+  {
+    "key": "os_msg_delete_body",
+    "en": "These messages will be removed from your chat history.",
+    "ar": "ستُحذف هذه الرسائل من سجل محادثتك.",
+    "zh": "这些消息将从你的聊天记录中删除。"
+  },
+  {
+    "key": "os_msg_delete_title",
+    "en": "Delete messages?",
+    "ar": "حذف الرسائل؟",
+    "zh": "删除消息？"
+  },
+  {
+    "key": "os_msg_emoji",
+    "en": "Emoji",
+    "ar": "الرموز التعبيرية",
+    "zh": "表情"
+  },
+  {
+    "key": "os_msg_empty_chat",
+    "en": "No messages yet",
+    "ar": "لا توجد رسائل بعد",
+    "zh": "暂无消息"
+  },
+  {
+    "key": "os_msg_file",
+    "en": "File",
+    "ar": "ملف",
+    "zh": "文件"
+  },
+  {
+    "key": "os_msg_forward",
+    "en": "Forward",
+    "ar": "إعادة توجيه",
+    "zh": "转发"
+  },
+  {
+    "key": "os_msg_forward_merged",
+    "en": "Forward as chat history",
+    "ar": "إعادة توجيه كسجل محادثة",
+    "zh": "合并转发"
+  },
+  {
+    "key": "os_msg_forward_separately",
+    "en": "Forward separately",
+    "ar": "إعادة توجيه بشكل منفصل",
+    "zh": "逐条转发"
+  },
+  {
+    "key": "os_msg_forward_to",
+    "en": "Forward to",
+    "ar": "إعادة توجيه إلى",
+    "zh": "转发给"
+  },
+  {
+    "key": "os_msg_hold_record",
+    "en": "Hold to record",
+    "ar": "اضغط مطولاً للتسجيل",
+    "zh": "按住录音"
+  },
+  {
+    "key": "os_msg_less_reactions",
+    "en": "Collapse reactions",
+    "ar": "طي التفاعلات",
+    "zh": "收起评论表情"
+  },
+  {
+    "key": "os_msg_locate",
+    "en": "View in chat",
+    "ar": "عرض في المحادثة",
+    "zh": "定位到聊天"
+  },
+  {
+    "key": "os_msg_location",
+    "en": "Location",
+    "ar": "الموقع",
+    "zh": "位置"
+  },
+  {
+    "key": "os_msg_media_unavailable",
+    "en": "This media is unavailable",
+    "ar": "هذه الوسائط غير متاحة",
+    "zh": "媒体内容不可用"
+  },
+  {
+    "key": "os_msg_members_count",
+    "en": "%d members",
+    "ar": "%d أعضاء",
+    "zh": "%d 位成员"
+  },
+  {
+    "key": "os_msg_missed_call",
+    "en": "Missed call",
+    "ar": "مكالمة فائتة",
+    "zh": "未接通"
+  },
+  {
+    "key": "os_msg_more_reactions",
+    "en": "More reactions",
+    "ar": "المزيد من التفاعلات",
+    "zh": "更多评论表情"
+  },
+  {
+    "key": "os_msg_no_files",
+    "en": "No shared files",
+    "ar": "لا توجد ملفات مشتركة",
+    "zh": "暂无共享文件"
+  },
+  {
+    "key": "os_msg_no_media",
+    "en": "No shared photos or videos",
+    "ar": "لا توجد صور أو مقاطع فيديو مشتركة",
+    "zh": "暂无共享图片和视频"
+  },
+  {
+    "key": "os_msg_no_messages",
+    "en": "No messages to display",
+    "ar": "لا توجد رسائل لعرضها",
+    "zh": "暂无可显示的消息"
+  },
+  {
+    "key": "os_msg_no_results",
+    "en": "No messages found",
+    "ar": "لم يتم العثور على رسائل",
+    "zh": "未找到消息"
+  },
+  {
+    "key": "os_msg_no_saved",
+    "en": "No saved messages",
+    "ar": "لا توجد رسائل محفوظة",
+    "zh": "暂无收藏消息"
+  },
+  {
+    "key": "os_msg_no_targets",
+    "en": "No contacts or chats found",
+    "ar": "لم يتم العثور على جهات اتصال أو محادثات",
+    "zh": "未找到联系人或会话"
+  },
+  {
+    "key": "os_msg_none_read",
+    "en": "No one has read this message yet",
+    "ar": "لم يقرأ أحد هذه الرسالة بعد",
+    "zh": "暂无已读成员"
+  },
+  {
+    "key": "os_msg_none_unread",
+    "en": "Everyone has read this message",
+    "ar": "قرأ الجميع هذه الرسالة",
+    "zh": "暂无未读成员"
+  },
+  {
+    "key": "os_msg_online",
+    "en": "online",
+    "ar": "متصل",
+    "zh": "在线"
+  },
+  {
+    "key": "os_msg_open",
+    "en": "Open",
+    "ar": "فتح",
+    "zh": "打开"
+  },
+  {
+    "key": "os_msg_optional_note",
+    "en": "Add a message (optional)",
+    "ar": "إضافة رسالة (اختياري)",
+    "zh": "添加附言（选填）"
+  },
+  {
+    "key": "os_msg_photo",
+    "en": "Photo",
+    "ar": "صورة",
+    "zh": "图片"
+  },
+  {
+    "key": "os_msg_placeholder",
+    "en": "Message…",
+    "ar": "رسالة…",
+    "zh": "发送消息…"
+  },
+  {
+    "key": "os_msg_react",
+    "en": "React",
+    "ar": "تفاعل",
+    "zh": "评论"
+  },
+  {
+    "key": "os_msg_read_count",
+    "en": "Read (%d)",
+    "ar": "مقروءة (%d)",
+    "zh": "已读（%d）"
+  },
+  {
+    "key": "os_msg_read_receipts",
+    "en": "Message readers",
+    "ar": "قراء الرسالة",
+    "zh": "消息阅读详情"
+  },
+  {
+    "key": "os_msg_recall",
+    "en": "Recall",
+    "ar": "سحب",
+    "zh": "撤回"
+  },
+  {
+    "key": "os_msg_recalled",
+    "en": "A message was recalled",
+    "ar": "تم سحب رسالة",
+    "zh": "一条消息已撤回"
+  },
+  {
+    "key": "os_msg_recent_chats",
+    "en": "Recent chats",
+    "ar": "المحادثات الأخيرة",
+    "zh": "最近聊天"
+  },
+  {
+    "key": "os_msg_reedit",
+    "en": "Edit again",
+    "ar": "تعديل مجددًا",
+    "zh": "重新编辑"
+  },
+  {
+    "key": "os_msg_release_cancel",
+    "en": "Release to cancel",
+    "ar": "حرر للإلغاء",
+    "zh": "松开取消"
+  },
+  {
+    "key": "os_msg_remove_saved",
+    "en": "Remove saved message?",
+    "ar": "إزالة الرسالة المحفوظة؟",
+    "zh": "移除收藏消息？"
+  },
+  {
+    "key": "os_msg_remove_saved_body",
+    "en": "This message will be removed from Saved Items.",
+    "ar": "ستُزال هذه الرسالة من العناصر المحفوظة.",
+    "zh": "此消息将从收藏中移除。"
+  },
+  {
+    "key": "os_msg_reply",
+    "en": "Reply",
+    "ar": "رد",
+    "zh": "回复"
+  },
+  {
+    "key": "os_msg_reply_unavailable",
+    "en": "Original message is unavailable",
+    "ar": "الرسالة الأصلية غير متاحة",
+    "zh": "原消息不可用"
+  },
+  {
+    "key": "os_msg_retry",
+    "en": "Retry",
+    "ar": "إعادة المحاولة",
+    "zh": "重试"
+  },
+  {
+    "key": "os_msg_save",
+    "en": "Save",
+    "ar": "حفظ",
+    "zh": "收藏"
+  },
+  {
+    "key": "os_msg_saved_items",
+    "en": "Saved Items",
+    "ar": "العناصر المحفوظة",
+    "zh": "收藏"
+  },
+  {
+    "key": "os_msg_saved_message",
+    "en": "Saved message",
+    "ar": "رسالة محفوظة",
+    "zh": "收藏消息"
+  },
+  {
+    "key": "os_msg_saved_unavailable",
+    "en": "This saved message is unavailable",
+    "ar": "هذه الرسالة المحفوظة غير متاحة",
+    "zh": "此收藏内容不可用"
+  },
+  {
+    "key": "os_msg_search",
+    "en": "Search messages",
+    "ar": "البحث في الرسائل",
+    "zh": "搜索消息"
+  },
+  {
+    "key": "os_msg_search_hint",
+    "en": "Search text in this chat",
+    "ar": "ابحث عن نص في هذه المحادثة",
+    "zh": "搜索当前聊天的文字消息"
+  },
+  {
+    "key": "os_msg_search_people",
+    "en": "Search contacts and chats",
+    "ar": "البحث عن جهات الاتصال والمحادثات",
+    "zh": "搜索联系人和会话"
+  },
+  {
+    "key": "os_msg_search_placeholder",
+    "en": "Search messages",
+    "ar": "البحث في الرسائل",
+    "zh": "搜索消息"
+  },
+  {
+    "key": "os_msg_select",
+    "en": "Select",
+    "ar": "تحديد",
+    "zh": "多选"
+  },
+  {
+    "key": "os_msg_selected_count",
+    "en": "%d selected",
+    "ar": "تم تحديد %d",
+    "zh": "已选 %d 条"
+  },
+  {
+    "key": "os_msg_send",
+    "en": "Send",
+    "ar": "إرسال",
+    "zh": "发送"
+  },
+  {
+    "key": "os_msg_sent",
+    "en": "Sent",
+    "ar": "تم الإرسال",
+    "zh": "已发送"
+  },
+  {
+    "key": "os_msg_shared_files",
+    "en": "Shared files",
+    "ar": "الملفات المشتركة",
+    "zh": "共享文件"
+  },
+  {
+    "key": "os_msg_shared_media",
+    "en": "Shared media",
+    "ar": "الوسائط المشتركة",
+    "zh": "共享媒体"
+  },
+  {
+    "key": "os_msg_slide_cancel",
+    "en": "Slide up to cancel · Release to send",
+    "ar": "اسحب لأعلى للإلغاء · حرر للإرسال",
+    "zh": "上滑取消 · 松开发送"
+  },
+  {
+    "key": "os_msg_typing",
+    "en": "typing…",
+    "ar": "يكتب…",
+    "zh": "正在输入…"
+  },
+  {
+    "key": "os_msg_unread_count",
+    "en": "Unread (%d)",
+    "ar": "غير مقروءة (%d)",
+    "zh": "未读（%d）"
+  },
+  {
+    "key": "os_msg_unsupported",
+    "en": "Unsupported message",
+    "ar": "رسالة غير مدعومة",
+    "zh": "暂不支持的消息"
+  },
+  {
+    "key": "os_msg_video",
+    "en": "Video",
+    "ar": "فيديو",
+    "zh": "视频"
+  },
+  {
+    "key": "os_msg_video_call",
+    "en": "Video call",
+    "ar": "مكالمة فيديو",
+    "zh": "视频通话"
+  },
+  {
+    "key": "os_msg_voice",
+    "en": "Voice message",
+    "ar": "رسالة صوتية",
+    "zh": "语音消息"
+  },
+  {
+    "key": "os_msg_voice_call",
+    "en": "Voice call",
+    "ar": "مكالمة صوتية",
+    "zh": "语音通话"
+  },
+  {
+    "key": "os_msg_you_recalled",
+    "en": "You recalled a message",
+    "ar": "لقد سحبت رسالة",
+    "zh": "你撤回了一条消息"
+  },
+  {
+    "key": "os_msg_search_members",
+    "en": "Search members",
+    "ar": "البحث عن أعضاء",
+    "zh": "搜索群成员"
+  },
+  {
+    "key": "os_msg_mention_all",
+    "en": "All",
+    "ar": "الجميع",
+    "zh": "所有人"
+  },
+  {
+    "key": "os_msg_reapply_friend",
+    "en": "Send friend request",
+    "ar": "إرسال طلب صداقة",
+    "zh": "重新申请好友"
+  },
+  {
+    "key": "os_msg_merge_failed",
+    "en": "Couldn't load chat history",
+    "ar": "تعذر تحميل سجل المحادثة",
+    "zh": "聊天记录加载失败"
+  },
+  {
+    "key": "os_msg_call_busy",
+    "en": "Busy",
+    "ar": "مشغول",
+    "zh": "对方忙线"
+  },
+  {
+    "key": "os_msg_receipts_unavailable",
+    "en": "Read receipts are unavailable",
+    "ar": "إيصالات القراءة غير متاحة",
+    "zh": "阅读详情暂不可用"
+  },
+  {
+    "key": "os_msg_save_album",
+    "en": "Save to Photos",
+    "ar": "حفظ في الصور",
+    "zh": "保存到相册"
+  },
+  {
+    "key": "os_msg_saved_album",
+    "en": "Saved to Photos",
+    "ar": "تم الحفظ في الصور",
+    "zh": "已保存到相册"
+  },
+  {
+    "key": "os_msg_save_album_failed",
+    "en": "Couldn't save to Photos",
+    "ar": "تعذر الحفظ في الصور",
+    "zh": "保存到相册失败"
+  },
+  {
+    "key": "os_msg_voice_history",
+    "en": "[Voice message] %d seconds",
+    "ar": "[رسالة صوتية] %d ثانية",
+    "zh": "[语音消息] %d 秒"
+  }
+]

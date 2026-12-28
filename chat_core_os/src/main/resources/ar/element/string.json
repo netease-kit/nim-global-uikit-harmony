@@ -1,0 +1,1888 @@
+{
+  "string": [
+    {
+      "name": "os_app_name",
+      "value": "CommsEase"
+    },
+    {
+      "name": "os_chats",
+      "value": "الدردشات"
+    },
+    {
+      "name": "os_contacts",
+      "value": "جهات الاتصال"
+    },
+    {
+      "name": "os_settings",
+      "value": "الإعدادات"
+    },
+    {
+      "name": "os_appearance",
+      "value": "المظهر"
+    },
+    {
+      "name": "os_light",
+      "value": "فاتح"
+    },
+    {
+      "name": "os_dark",
+      "value": "داكن"
+    },
+    {
+      "name": "os_language",
+      "value": "اللغة"
+    },
+    {
+      "name": "os_language_english",
+      "value": "English"
+    },
+    {
+      "name": "os_language_arabic",
+      "value": "العربية"
+    },
+    {
+      "name": "os_language_chinese",
+      "value": "简体中文"
+    },
+    {
+      "name": "os_all",
+      "value": "الكل"
+    },
+    {
+      "name": "os_unread",
+      "value": "غير المقروءة"
+    },
+    {
+      "name": "os_groups",
+      "value": "المجموعات"
+    },
+    {
+      "name": "os_new_chat",
+      "value": "دردشة جديدة"
+    },
+    {
+      "name": "os_new_contacts",
+      "value": "رسائل التحقق"
+    },
+    {
+      "name": "os_friend_requests",
+      "value": "رسائل التحقق"
+    },
+    {
+      "name": "os_verify_tab_friend",
+      "value": "الأصدقاء"
+    },
+    {
+      "name": "os_verify_tab_group",
+      "value": "المجموعات"
+    },
+    {
+      "name": "os_team_verify_empty",
+      "value": "لا توجد رسائل تحقق للمجموعات"
+    },
+    {
+      "name": "os_team_verify_application",
+      "value": "طلب الانضمام"
+    },
+    {
+      "name": "os_team_verify_invitation",
+      "value": "دعوة للانضمام"
+    },
+    {
+      "name": "os_team_verify_accept_application",
+      "value": "تمت الموافقة على طلب الانضمام"
+    },
+    {
+      "name": "os_team_verify_reject_application",
+      "value": "تم رفض طلب الانضمام"
+    },
+    {
+      "name": "os_team_verify_accept_invitation",
+      "value": "تم قبول الدعوة"
+    },
+    {
+      "name": "os_team_verify_reject_invitation",
+      "value": "تم رفض الدعوة"
+    },
+    {
+      "name": "os_friend_requests_count",
+      "value": "رسائل التحقق (%s)"
+    },
+    {
+      "name": "os_group_requests",
+      "value": "طلبات المجموعات"
+    },
+    {
+      "name": "os_search",
+      "value": "بحث"
+    },
+    {
+      "name": "os_search_contacts",
+      "value": "البحث في جهات الاتصال"
+    },
+    {
+      "name": "os_search_messages",
+      "value": "البحث في الرسائل"
+    },
+    {
+      "name": "os_cancel",
+      "value": "إلغاء"
+    },
+    {
+      "name": "os_save",
+      "value": "حفظ"
+    },
+    {
+      "name": "os_done",
+      "value": "تم"
+    },
+    {
+      "name": "os_clear_input",
+      "value": "مسح الإدخال"
+    },
+    {
+      "name": "os_copy",
+      "value": "نسخ"
+    },
+    {
+      "name": "os_delete",
+      "value": "حذف"
+    },
+    {
+      "name": "os_retry",
+      "value": "إعادة المحاولة"
+    },
+    {
+      "name": "os_empty_chats",
+      "value": "لا توجد دردشات بعد"
+    },
+    {
+      "name": "os_empty_contacts",
+      "value": "لا توجد جهات اتصال بعد"
+    },
+    {
+      "name": "os_add_friend",
+      "value": "إضافة صديق"
+    },
+    {
+      "name": "os_notifications",
+      "value": "الإشعارات"
+    },
+    {
+      "name": "os_about",
+      "value": "حول CommsEase"
+    },
+    {
+      "name": "os_log_out",
+      "value": "تسجيل الخروج"
+    },
+    {
+      "name": "os_chat_title",
+      "value": "الدردشة"
+    },
+    {
+      "name": "os_group_entry",
+      "value": "المجموعات"
+    },
+    {
+      "name": "os_loading",
+      "value": "جارٍ التحميل…"
+    },
+    {
+      "name": "os_load_failed",
+      "value": "تعذر التحميل. حاول مرة أخرى."
+    },
+    {
+      "name": "os_pin",
+      "value": "تثبيت"
+    },
+    {
+      "name": "os_unpin",
+      "value": "إلغاء التثبيت"
+    },
+    {
+      "name": "os_mute",
+      "value": "كتم الإشعارات"
+    },
+    {
+      "name": "os_unmute",
+      "value": "إلغاء كتم الإشعارات"
+    },
+    {
+      "name": "os_new_group",
+      "value": "مجموعة جديدة"
+    },
+    {
+      "name": "os_back",
+      "value": "رجوع"
+    },
+    {
+      "name": "os_message",
+      "value": "رسالة"
+    },
+    {
+      "name": "os_audio_call",
+      "value": "صوت"
+    },
+    {
+      "name": "os_video_call",
+      "value": "فيديو"
+    },
+    {
+      "name": "os_shared_content",
+      "value": "المحتوى المشترك"
+    },
+    {
+      "name": "os_media",
+      "value": "الوسائط"
+    },
+    {
+      "name": "os_documents",
+      "value": "المستندات"
+    },
+    {
+      "name": "os_welcome",
+      "value": "مرحبًا بك في CommsEase"
+    },
+    {
+      "name": "os_welcome_subtitle",
+      "value": "تواصل مع من يهمك أمرهم"
+    },
+    {
+      "name": "os_get_started",
+      "value": "ابدأ الآن"
+    },
+    {
+      "name": "os_register_login",
+      "value": "إنشاء حساب / تسجيل الدخول"
+    },
+    {
+      "name": "os_account",
+      "value": "الحساب"
+    },
+    {
+      "name": "os_password",
+      "value": "كلمة المرور"
+    },
+    {
+      "name": "os_login",
+      "value": "تسجيل الدخول"
+    },
+    {
+      "name": "os_account_invalid",
+      "value": "أدخل الحساب"
+    },
+    {
+      "name": "os_password_invalid",
+      "value": "أدخل كلمة المرور"
+    },
+    {
+      "name": "os_phone_number",
+      "value": "رقم الهاتف"
+    },
+    {
+      "name": "os_sms_code",
+      "value": "رمز التحقق"
+    },
+    {
+      "name": "os_get_code",
+      "value": "إرسال الرمز"
+    },
+    {
+      "name": "os_continue",
+      "value": "متابعة"
+    },
+    {
+      "name": "os_phone_invalid",
+      "value": "أدخل رقم هاتف صحيحًا"
+    },
+    {
+      "name": "os_code_invalid",
+      "value": "أدخل رمز التحقق"
+    },
+    {
+      "name": "os_login_failed",
+      "value": "تعذر تسجيل الدخول. حاول مرة أخرى."
+    },
+    {
+      "name": "os_code_failed",
+      "value": "تعذر إرسال الرمز. حاول مرة أخرى."
+    },
+    {
+      "name": "os_agree_terms",
+      "value": "قرأت الشروط وسياسة الخصوصية وأوافق عليهما"
+    },
+    {
+      "name": "os_terms",
+      "value": "شروط الخدمة"
+    },
+    {
+      "name": "os_privacy",
+      "value": "سياسة الخصوصية"
+    },
+    {
+      "name": "os_agree_required",
+      "value": "يرجى الموافقة على الشروط وسياسة الخصوصية"
+    },
+    {
+      "name": "os_about_intro",
+      "value": "مراسلة فورية لمحادثاتك اليومية."
+    },
+    {
+      "name": "os_saved_items",
+      "value": "المفضلة"
+    },
+    {
+      "name": "os_notify_messages",
+      "value": "إشعارات الرسائل الجديدة"
+    },
+    {
+      "name": "os_notify_preview",
+      "value": "عرض معاينات الرسائل"
+    },
+    {
+      "name": "os_notify_sound",
+      "value": "صوت التنبيهات داخل التطبيق"
+    },
+    {
+      "name": "os_notify_vibrate",
+      "value": "الاهتزاز داخل التطبيق"
+    },
+    {
+      "name": "os_uikit_version",
+      "value": "إصدار UIKit"
+    },
+    {
+      "name": "os_sdk_version",
+      "value": "إصدار NIM SDK"
+    },
+    {
+      "name": "os_switch_direction",
+      "value": "اتجاه التخطيط"
+    },
+    {
+      "name": "os_system_default",
+      "value": "تلقائي"
+    },
+    {
+      "name": "os_confirm_logout",
+      "value": "هل تريد تسجيل الخروج من CommsEase؟"
+    },
+    {
+      "name": "os_empty_saved",
+      "value": "لا توجد عناصر محفوظة بعد"
+    },
+    {
+      "name": "os_reply",
+      "value": "رد"
+    },
+    {
+      "name": "os_forward",
+      "value": "إعادة توجيه"
+    },
+    {
+      "name": "os_select",
+      "value": "تحديد"
+    },
+    {
+      "name": "os_revoke",
+      "value": "سحب"
+    },
+    {
+      "name": "os_save_item",
+      "value": "حفظ"
+    },
+    {
+      "name": "os_send",
+      "value": "إرسال"
+    },
+    {
+      "name": "os_message_placeholder",
+      "value": "رسالة…"
+    },
+    {
+      "name": "os_photos",
+      "value": "الصور"
+    },
+    {
+      "name": "os_camera",
+      "value": "الكاميرا"
+    },
+    {
+      "name": "os_file",
+      "value": "ملف"
+    },
+    {
+      "name": "os_location",
+      "value": "الموقع"
+    },
+    {
+      "name": "os_voice",
+      "value": "رسالة صوتية"
+    },
+    {
+      "name": "os_video",
+      "value": "فيديو"
+    },
+    {
+      "name": "os_photo",
+      "value": "صورة"
+    },
+    {
+      "name": "os_chat_history",
+      "value": "سجل الدردشة"
+    },
+    {
+      "name": "os_unsupported",
+      "value": "رسالة غير مدعومة"
+    },
+    {
+      "name": "os_not_friend",
+      "value": "أضف جهة الاتصال كصديق لإرسال الرسائل"
+    },
+    {
+      "name": "os_search_in_chat",
+      "value": "البحث في الدردشة"
+    },
+    {
+      "name": "os_recording",
+      "value": "جارٍ التسجيل…"
+    },
+    {
+      "name": "os_hold_to_talk",
+      "value": "اضغط مطولًا للتحدث"
+    },
+    {
+      "name": "os_optional_note",
+      "value": "إضافة رسالة"
+    },
+    {
+      "name": "os_merge_forward",
+      "value": "دمج وإعادة توجيه"
+    },
+    {
+      "name": "os_individual_forward",
+      "value": "إعادة التوجيه بشكل منفصل"
+    },
+    {
+      "name": "os_remove",
+      "value": "إزالة"
+    },
+    {
+      "name": "os_read",
+      "value": "مقروءة"
+    },
+    {
+      "name": "os_unread_members",
+      "value": "غير المقروءة"
+    },
+    {
+      "name": "os_typing",
+      "value": "يكتب…"
+    },
+    {
+      "name": "os_no_results",
+      "value": "لا توجد نتائج"
+    },
+    {
+      "name": "os_search_account",
+      "value": "البحث بمعرّف الحساب"
+    },
+    {
+      "name": "os_logout_failed",
+      "value": "تعذر تسجيل الخروج. حاول مرة أخرى."
+    },
+    {
+      "name": "os_more",
+      "value": "المزيد"
+    },
+    {
+      "name": "os_confirm",
+      "value": "تأكيد"
+    },
+    {
+      "name": "os_delete_friend",
+      "value": "حذف صديق"
+    },
+    {
+      "name": "os_delete_friend_confirm",
+      "value": "هل تريد حذف هذا الصديق من جهات اتصالك؟"
+    },
+    {
+      "name": "os_request_message",
+      "value": "رسالة الطلب"
+    },
+    {
+      "name": "os_remark",
+      "value": "ملاحظة"
+    },
+    {
+      "name": "os_unblock",
+      "value": "إلغاء الحظر"
+    },
+    {
+      "name": "os_block",
+      "value": "حظر"
+    },
+    {
+      "name": "os_block_confirm",
+      "value": "هل تريد حظر جهة الاتصال هذه؟"
+    },
+    {
+      "name": "os_unblock_confirm",
+      "value": "هل تريد إلغاء حظر جهة الاتصال هذه؟"
+    },
+    {
+      "name": "os_block_list",
+      "value": "قائمة الحظر"
+    },
+    {
+      "name": "os_my_profile",
+      "value": "ملفي الشخصي"
+    },
+    {
+      "name": "os_name",
+      "value": "الاسم"
+    },
+    {
+      "name": "os_signature",
+      "value": "نبذة"
+    },
+    {
+      "name": "os_decline",
+      "value": "رفض"
+    },
+    {
+      "name": "os_accept",
+      "value": "قبول"
+    },
+    {
+      "name": "os_accepted",
+      "value": "تم القبول"
+    },
+    {
+      "name": "os_declined",
+      "value": "تم الرفض"
+    },
+    {
+      "name": "os_pending",
+      "value": "قيد الانتظار"
+    },
+    {
+      "name": "os_processed",
+      "value": "تمت المعالجة"
+    },
+    {
+      "name": "os_no_requests",
+      "value": "لا توجد طلبات بعد"
+    },
+    {
+      "name": "os_account_id",
+      "value": "معرّف الحساب"
+    },
+    {
+      "name": "os_no_blocked",
+      "value": "لا توجد جهات اتصال محظورة"
+    },
+    {
+      "name": "os_my_groups",
+      "value": "مجموعاتي"
+    },
+    {
+      "name": "os_add_members",
+      "value": "إضافة أعضاء"
+    },
+    {
+      "name": "os_members",
+      "value": "الأعضاء"
+    },
+    {
+      "name": "os_managers",
+      "value": "مشرفو المجموعة"
+    },
+    {
+      "name": "os_add_administrator",
+      "value": "إضافة مشرف"
+    },
+    {
+      "name": "os_remove_admin_confirm_title",
+      "value": "إزالة صلاحيات الإشراف عن %s؟"
+    },
+    {
+      "name": "os_group_permissions",
+      "value": "أذونات المجموعة"
+    },
+    {
+      "name": "os_transfer_owner",
+      "value": "نقل الملكية"
+    },
+    {
+      "name": "os_transfer_owner_confirm",
+      "value": "هل تريد نقل ملكية المجموعة إلى العضو المحدد؟"
+    },
+    {
+      "name": "os_member_info",
+      "value": "معلومات العضو"
+    },
+    {
+      "name": "os_find_group",
+      "value": "البحث عن مجموعة"
+    },
+    {
+      "name": "os_announcement",
+      "value": "إعلان المجموعة"
+    },
+    {
+      "name": "os_group_name",
+      "value": "اسم المجموعة"
+    },
+    {
+      "name": "os_group_intro",
+      "value": "وصف المجموعة"
+    },
+    {
+      "name": "os_group_edit_name",
+      "value": "تعديل الاسم"
+    },
+    {
+      "name": "os_group_edit_description",
+      "value": "تعديل الوصف"
+    },
+    {
+      "name": "os_my_group_nick",
+      "value": "لقبي في المجموعة"
+    },
+    {
+      "name": "os_group_info",
+      "value": "معلومات المجموعة"
+    },
+    {
+      "name": "os_owner",
+      "value": "المالك"
+    },
+    {
+      "name": "os_manager",
+      "value": "مشرف"
+    },
+    {
+      "name": "os_member_muted",
+      "value": "مكتوم"
+    },
+    {
+      "name": "os_member_count",
+      "value": "%s أعضاء"
+    },
+    {
+      "name": "os_group_avatar",
+      "value": "صورة المجموعة"
+    },
+    {
+      "name": "os_mute_group",
+      "value": "كتم أعضاء المجموعة"
+    },
+    {
+      "name": "os_unmute_group",
+      "value": "إلغاء كتم أعضاء المجموعة"
+    },
+    {
+      "name": "os_dismiss_group",
+      "value": "حل المجموعة"
+    },
+    {
+      "name": "os_dismiss_group_confirm",
+      "value": "هل تريد حل هذه المجموعة لجميع الأعضاء؟"
+    },
+    {
+      "name": "os_leave_group",
+      "value": "مغادرة المجموعة"
+    },
+    {
+      "name": "os_leave_group_confirm",
+      "value": "هل تريد مغادرة هذه المجموعة؟"
+    },
+    {
+      "name": "os_remove_manager",
+      "value": "إزالة المشرف"
+    },
+    {
+      "name": "os_set_manager",
+      "value": "تعيين مشرف"
+    },
+    {
+      "name": "os_no_members",
+      "value": "لم يتم العثور على أعضاء"
+    },
+    {
+      "name": "os_unmute_member",
+      "value": "إلغاء كتم العضو"
+    },
+    {
+      "name": "os_mute_member",
+      "value": "كتم العضو"
+    },
+    {
+      "name": "os_remove_member",
+      "value": "إزالة العضو"
+    },
+    {
+      "name": "os_remove_member_confirm",
+      "value": "هل تريد إزالة هذا العضو من المجموعة؟"
+    },
+    {
+      "name": "os_remove_member_title",
+      "value": "إزالة %s"
+    },
+    {
+      "name": "os_join_permission",
+      "value": "الانضمام إلى المجموعة"
+    },
+    {
+      "name": "os_join_freely",
+      "value": "يمكن لأي شخص الانضمام"
+    },
+    {
+      "name": "os_join_approval",
+      "value": "يتطلب الموافقة"
+    },
+    {
+      "name": "os_invite_only",
+      "value": "بالدعوة فقط"
+    },
+    {
+      "name": "os_invite_permission",
+      "value": "من يمكنه دعوة الأعضاء"
+    },
+    {
+      "name": "os_admins_only",
+      "value": "مالك المجموعة"
+    },
+    {
+      "name": "os_all_members",
+      "value": "الجميع"
+    },
+    {
+      "name": "os_edit_permission",
+      "value": "من يمكنه تعديل معلومات المجموعة"
+    },
+    {
+      "name": "os_invitation_approval",
+      "value": "قبول الدعوة"
+    },
+    {
+      "name": "os_join_needs_approval",
+      "value": "الانضمام يتطلب موافقة"
+    },
+    {
+      "name": "os_approval_required",
+      "value": "يتطلب القبول"
+    },
+    {
+      "name": "os_approval_not_required",
+      "value": "الانضمام مباشرة"
+    },
+    {
+      "name": "os_open_group",
+      "value": "فتح المجموعة"
+    },
+    {
+      "name": "os_join_group",
+      "value": "الانضمام إلى المجموعة"
+    },
+    {
+      "name": "os_no_groups",
+      "value": "لا توجد مجموعات بعد"
+    },
+    {
+      "name": "os_group_id",
+      "value": "معرّف المجموعة"
+    },
+    {
+      "name": "os_no_announcement",
+      "value": "لا يوجد إعلان بعد"
+    },
+    {
+      "name": "os_phone",
+      "value": "الهاتف"
+    },
+    {
+      "name": "os_email",
+      "value": "البريد الإلكتروني"
+    },
+    {
+      "name": "os_birthday",
+      "value": "تاريخ الميلاد"
+    },
+    {
+      "name": "os_gender",
+      "value": "الجنس"
+    },
+    {
+      "name": "os_gender_male",
+      "value": "ذكر"
+    },
+    {
+      "name": "os_gender_female",
+      "value": "أنثى"
+    },
+    {
+      "name": "os_gender_other",
+      "value": "آخر"
+    },
+    {
+      "name": "os_shared_media_count",
+      "value": "الصور: %s · الفيديوهات: %s"
+    },
+    {
+      "name": "os_shared_files_count",
+      "value": "الملفات: %s"
+    },
+    {
+      "name": "os_action_failed",
+      "value": "تعذر إكمال الإجراء. حاول مرة أخرى."
+    },
+    {
+      "name": "os_delete_conversation_confirm",
+      "value": "هل تريد حذف هذه المحادثة؟"
+    },
+    {
+      "name": "os_call_record",
+      "value": "مكالمة"
+    },
+    {
+      "name": "os_incoming_call",
+      "value": "مكالمة واردة"
+    },
+    {
+      "name": "os_incoming_audio",
+      "value": "مكالمة صوتية واردة"
+    },
+    {
+      "name": "os_incoming_video",
+      "value": "مكالمة فيديو واردة"
+    },
+    {
+      "name": "os_call_failed",
+      "value": "تعذر بدء المكالمة. حاول مرة أخرى."
+    },
+    {
+      "name": "os_new_message",
+      "value": "رسالة جديدة"
+    },
+    {
+      "name": "os_msg_action_failed",
+      "value": "تعذر إكمال الإجراء. حاول مرة أخرى."
+    },
+    {
+      "name": "os_msg_attachment",
+      "value": "المرفقات"
+    },
+    {
+      "name": "os_msg_call_cancelled",
+      "value": "ملغاة"
+    },
+    {
+      "name": "os_msg_call_declined",
+      "value": "مرفوضة"
+    },
+    {
+      "name": "os_msg_call_ended",
+      "value": "انتهت المكالمة"
+    },
+    {
+      "name": "os_msg_cannot_send",
+      "value": "لا يمكنك إرسال رسائل في هذه المحادثة."
+    },
+    {
+      "name": "os_msg_chat_history",
+      "value": "سجل المحادثة"
+    },
+    {
+      "name": "os_msg_chat_info",
+      "value": "معلومات المحادثة"
+    },
+    {
+      "name": "os_msg_contacts",
+      "value": "جهات الاتصال"
+    },
+    {
+      "name": "os_msg_copy",
+      "value": "نسخ"
+    },
+    {
+      "name": "os_msg_delete_body",
+      "value": "ستُحذف هذه الرسائل من سجل محادثتك."
+    },
+    {
+      "name": "os_msg_delete_title",
+      "value": "حذف الرسائل؟"
+    },
+    {
+      "name": "os_msg_emoji",
+      "value": "الرموز التعبيرية"
+    },
+    {
+      "name": "os_msg_backspace",
+      "value": "مسح"
+    },
+    {
+      "name": "os_msg_empty_chat",
+      "value": "لا توجد رسائل بعد"
+    },
+    {
+      "name": "os_msg_file",
+      "value": "ملف"
+    },
+    {
+      "name": "os_msg_forward",
+      "value": "إعادة توجيه"
+    },
+    {
+      "name": "os_msg_forward_merged",
+      "value": "إعادة توجيه كسجل محادثة"
+    },
+    {
+      "name": "os_msg_forward_separately",
+      "value": "إعادة توجيه بشكل منفصل"
+    },
+    {
+      "name": "os_msg_forward_to",
+      "value": "إعادة توجيه إلى"
+    },
+    {
+      "name": "os_msg_hold_record",
+      "value": "اضغط مطولاً للتسجيل"
+    },
+    {
+      "name": "os_msg_less_reactions",
+      "value": "طي التفاعلات"
+    },
+    {
+      "name": "os_msg_locate",
+      "value": "عرض في المحادثة"
+    },
+    {
+      "name": "os_msg_location",
+      "value": "الموقع"
+    },
+    {
+      "name": "os_msg_media_unavailable",
+      "value": "هذه الوسائط غير متاحة"
+    },
+    {
+      "name": "os_msg_members_count",
+      "value": "%s أعضاء"
+    },
+    {
+      "name": "os_msg_missed_call",
+      "value": "مكالمة فائتة"
+    },
+    {
+      "name": "os_msg_more_reactions",
+      "value": "المزيد من التفاعلات"
+    },
+    {
+      "name": "os_msg_no_files",
+      "value": "لا توجد ملفات مشتركة"
+    },
+    {
+      "name": "os_msg_no_media",
+      "value": "لا توجد صور أو مقاطع فيديو مشتركة"
+    },
+    {
+      "name": "os_msg_no_messages",
+      "value": "لا توجد رسائل لعرضها"
+    },
+    {
+      "name": "os_msg_no_results",
+      "value": "لم يتم العثور على رسائل"
+    },
+    {
+      "name": "os_msg_no_saved",
+      "value": "لا توجد رسائل محفوظة"
+    },
+    {
+      "name": "os_msg_no_targets",
+      "value": "لم يتم العثور على جهات اتصال أو محادثات"
+    },
+    {
+      "name": "os_msg_none_read",
+      "value": "لم يقرأ أحد هذه الرسالة بعد"
+    },
+    {
+      "name": "os_msg_none_unread",
+      "value": "قرأ الجميع هذه الرسالة"
+    },
+    {
+      "name": "os_msg_online",
+      "value": "متصل"
+    },
+    {
+      "name": "os_msg_open",
+      "value": "فتح"
+    },
+    {
+      "name": "os_msg_optional_note",
+      "value": "إضافة رسالة (اختياري)"
+    },
+    {
+      "name": "os_msg_photo",
+      "value": "صورة"
+    },
+    {
+      "name": "os_msg_placeholder",
+      "value": "اكتب رسالة"
+    },
+    {
+      "name": "os_msg_react",
+      "value": "تفاعل"
+    },
+    {
+      "name": "os_msg_read_count",
+      "value": "مقروءة (%s)"
+    },
+    {
+      "name": "os_msg_read_receipts",
+      "value": "حالة القراءة"
+    },
+    {
+      "name": "os_msg_recall",
+      "value": "سحب"
+    },
+    {
+      "name": "os_msg_recalled",
+      "value": "تم سحب رسالة"
+    },
+    {
+      "name": "os_msg_recent_chats",
+      "value": "المحادثات الأخيرة"
+    },
+    {
+      "name": "os_msg_reedit",
+      "value": "تعديل مجددًا"
+    },
+    {
+      "name": "os_msg_release_cancel",
+      "value": "حرر للإلغاء"
+    },
+    {
+      "name": "os_msg_remove_saved",
+      "value": "إزالة الرسالة من المفضلة؟"
+    },
+    {
+      "name": "os_msg_remove_saved_body",
+      "value": "ستُزال هذه الرسالة من المفضلة."
+    },
+    {
+      "name": "os_msg_reply",
+      "value": "رد"
+    },
+    {
+      "name": "os_msg_reply_unavailable",
+      "value": "الرسالة الأصلية غير متاحة"
+    },
+    {
+      "name": "os_msg_retry",
+      "value": "إعادة المحاولة"
+    },
+    {
+      "name": "os_msg_save",
+      "value": "حفظ"
+    },
+    {
+      "name": "os_msg_saved_items",
+      "value": "المفضلة"
+    },
+    {
+      "name": "os_msg_saved_message",
+      "value": "رسالة محفوظة"
+    },
+    {
+      "name": "os_msg_saved_unavailable",
+      "value": "هذه الرسالة المحفوظة غير متاحة"
+    },
+    {
+      "name": "os_msg_search",
+      "value": "البحث في الرسائل"
+    },
+    {
+      "name": "os_msg_search_hint",
+      "value": "ابحث عن نص في هذه المحادثة"
+    },
+    {
+      "name": "os_msg_search_people",
+      "value": "البحث عن جهات الاتصال والمحادثات"
+    },
+    {
+      "name": "os_msg_search_placeholder",
+      "value": "البحث في الرسائل"
+    },
+    {
+      "name": "os_msg_search_tab_messages",
+      "value": "الرسائل"
+    },
+    {
+      "name": "os_msg_search_tab_files",
+      "value": "المستندات"
+    },
+    {
+      "name": "os_msg_search_tab_media",
+      "value": "الصور/الفيديو"
+    },
+    {
+      "name": "os_msg_search_empty",
+      "value": "البحث عن الرسائل"
+    },
+    {
+      "name": "os_msg_select",
+      "value": "تحديد"
+    },
+    {
+      "name": "os_msg_selected_count",
+      "value": "تم تحديد %s"
+    },
+    {
+      "name": "os_msg_send",
+      "value": "إرسال"
+    },
+    {
+      "name": "os_msg_sent",
+      "value": "تم الإرسال"
+    },
+    {
+      "name": "os_msg_share",
+      "value": "مشاركة"
+    },
+    {
+      "name": "os_msg_shared_files",
+      "value": "الملفات المشتركة"
+    },
+    {
+      "name": "os_msg_shared_media",
+      "value": "الوسائط المشتركة"
+    },
+    {
+      "name": "os_msg_slide_cancel",
+      "value": "اسحب لأعلى للإلغاء · حرر للإرسال"
+    },
+    {
+      "name": "os_msg_typing",
+      "value": "يكتب…"
+    },
+    {
+      "name": "os_msg_unread_count",
+      "value": "غير مقروءة (%s)"
+    },
+    {
+      "name": "os_msg_unsupported",
+      "value": "رسالة غير مدعومة"
+    },
+    {
+      "name": "os_msg_video",
+      "value": "فيديو"
+    },
+    {
+      "name": "os_msg_video_call",
+      "value": "مكالمة فيديو"
+    },
+    {
+      "name": "os_msg_voice",
+      "value": "رسالة صوتية"
+    },
+    {
+      "name": "os_msg_voice_call",
+      "value": "مكالمة صوتية"
+    },
+    {
+      "name": "os_msg_you_recalled",
+      "value": "لقد سحبت رسالة"
+    },
+    {
+      "name": "os_operation_failed",
+      "value": "تعذر إكمال العملية. يرجى المحاولة مرة أخرى."
+    },
+    {
+      "name": "os_operation_succeeded",
+      "value": "تم"
+    },
+    {
+      "name": "os_permission_denied",
+      "value": "ليست لديك صلاحية لتنفيذ هذا الإجراء."
+    },
+    {
+      "name": "os_no_user_found",
+      "value": "لم يتم العثور على حساب مطابق"
+    },
+    {
+      "name": "os_members_failed",
+      "value": "تعذرت دعوة %s أعضاء"
+    },
+    {
+      "name": "os_msg_search_members",
+      "value": "البحث عن أعضاء"
+    },
+    {
+      "name": "os_msg_mention_all",
+      "value": "الجميع"
+    },
+    {
+      "name": "os_msg_reapply_friend",
+      "value": "إرسال طلب صداقة"
+    },
+    {
+      "name": "os_msg_merge_failed",
+      "value": "تعذر تحميل سجل المحادثة"
+    },
+    {
+      "name": "os_msg_call_busy",
+      "value": "مشغول"
+    },
+    {
+      "name": "os_msg_receipts_unavailable",
+      "value": "إيصالات القراءة غير متاحة"
+    },
+    {
+      "name": "os_msg_save_album",
+      "value": "حفظ في الصور"
+    },
+    {
+      "name": "os_msg_saved_album",
+      "value": "تم الحفظ في الصور"
+    },
+    {
+      "name": "os_msg_save_album_failed",
+      "value": "تعذر الحفظ في الصور"
+    },
+    {
+      "name": "os_msg_voice_history",
+      "value": "[رسالة صوتية] %s ثانية"
+    },
+    {
+      "name": "os_links",
+      "value": "الروابط"
+    },
+    {
+      "name": "os_groups_in_common",
+      "value": "المجموعات المشتركة"
+    },
+    {
+      "name": "os_no_common_groups",
+      "value": "المجموعات المشتركة غير متاحة"
+    },
+    {
+      "name": "os_customise_chat",
+      "value": "تخصيص الدردشة"
+    },
+    {
+      "name": "os_wallpaper_chat_colour",
+      "value": "الخلفية · لون الدردشة"
+    },
+    {
+      "name": "os_unavailable_content",
+      "value": "لا يوجد محتوى متاح"
+    },
+    {
+      "name": "os_block_contact",
+      "value": "حظر %s"
+    },
+    {
+      "name": "os_feature_unavailable",
+      "value": "غير متاح بعد"
+    },
+    {
+      "name": "os_audio",
+      "value": "صوت"
+    },
+    {
+      "name": "os_channels",
+      "value": "القنوات"
+    },
+    {
+      "name": "os_recent",
+      "value": "عمليات البحث الأخيرة"
+    },
+    {
+      "name": "os_friend_section",
+      "value": "الأصدقاء"
+    },
+    {
+      "name": "os_discussion",
+      "value": "مجموعات النقاش"
+    },
+    {
+      "name": "os_discussion_group",
+      "value": "نقاش جديد"
+    },
+    {
+      "name": "os_advanced_group",
+      "value": "مجموعة متقدمة"
+    },
+    {
+      "name": "os_no_channels",
+      "value": "لا توجد قنوات متاحة"
+    },
+    {
+      "name": "os_msg_replying_to",
+      "value": "الرد على %s"
+    },
+    {
+      "name": "os_msg_recents",
+      "value": "المستخدمة مؤخرًا"
+    },
+    {
+      "name": "os_msg_all_emojis",
+      "value": "كل الرموز التعبيرية"
+    },
+    {
+      "name": "os_msg_shoot",
+      "value": "التقاط"
+    },
+    {
+      "name": "os_msg_finger_guessing",
+      "value": "حجر ورقة مقص"
+    },
+    {
+      "name": "os_msg_notification",
+      "value": "إشعار"
+    },
+    {
+      "name": "os_msg_expand_images",
+      "value": "عرض %s صور"
+    },
+    {
+      "name": "os_msg_mark",
+      "value": "وضع علامة"
+    },
+    {
+      "name": "os_msg_memoji",
+      "value": "ميموجي"
+    },
+    {
+      "name": "os_msg_ui_unavailable",
+      "value": "غير متاح بعد"
+    },
+    {
+      "name": "os_stickers",
+      "value": "الملصقات"
+    },
+    {
+      "name": "os_favourites",
+      "value": "المفضلة"
+    },
+    {
+      "name": "os_msg_unsend",
+      "value": "إلغاء الإرسال"
+    },
+    {
+      "name": "os_msg_recall_title",
+      "value": "سحب الرسالة"
+    },
+    {
+      "name": "os_msg_recall_confirm",
+      "value": "هل أنت متأكد من سحب هذه الرسالة؟"
+    },
+    {
+      "name": "os_msg_favorite",
+      "value": "إضافة إلى المفضلة"
+    },
+    {
+      "name": "os_msg_take_video",
+      "value": "تسجيل فيديو"
+    },
+    {
+      "name": "os_shared_media_count_one_one",
+      "value": "الصور: %s · الفيديوهات: %s"
+    },
+    {
+      "name": "os_shared_media_count_one_many",
+      "value": "الصور: %s · الفيديوهات: %s"
+    },
+    {
+      "name": "os_shared_media_count_many_one",
+      "value": "الصور: %s · الفيديوهات: %s"
+    },
+    {
+      "name": "os_shared_files_count_one",
+      "value": "الملفات: %s"
+    },
+    {
+      "name": "os_msg_tool_video_call",
+      "value": "مكالمة\nفيديو"
+    },
+    {
+      "name": "os_msg_tool_finger_guessing",
+      "value": "لعبة\nالأصابع"
+    },
+    {
+      "name": "os_team_settings",
+      "value": "الإعدادات"
+    },
+    {
+      "name": "os_team_my_settings",
+      "value": "إعداداتي"
+    },
+    {
+      "name": "os_team_permission",
+      "value": "الأذونات"
+    },
+    {
+      "name": "os_team_history",
+      "value": "السجل"
+    },
+    {
+      "name": "os_team_selected",
+      "value": "المحدد %s"
+    },
+    {
+      "name": "os_team_avatar_text",
+      "value": "أدخل نص الصورة الرمزية"
+    },
+    {
+      "name": "os_team_select_icon",
+      "value": "اختر أيقونة"
+    },
+    {
+      "name": "os_team_change_avatar",
+      "value": "تغيير الصورة الرمزية"
+    },
+    {
+      "name": "os_team_avatar",
+      "value": "الصورة الرمزية"
+    },
+    {
+      "name": "os_team_shoot",
+      "value": "التقاط صورة"
+    },
+    {
+      "name": "os_team_album",
+      "value": "ألبوم الصور"
+    },
+    {
+      "name": "os_team_invite_members",
+      "value": "دعوة أعضاء جدد"
+    },
+    {
+      "name": "os_team_add",
+      "value": "إضافة"
+    },
+    {
+      "name": "os_team_pin_chat",
+      "value": "تثبيت المحادثة"
+    },
+    {
+      "name": "os_msg_keyboard",
+      "value": "لوحة المفاتيح"
+    },
+    {
+      "name": "os_search_group",
+      "value": "البحث عن مجموعة"
+    },
+    {
+      "name": "os_expired",
+      "value": "منتهي الصلاحية"
+    },
+    {
+      "name": "os_added",
+      "value": "تمت الإضافة"
+    },
+    {
+      "name": "os_group_unavailable",
+      "value": "لم تعد هذه المجموعة متاحة"
+    },
+    {
+      "name": "os_close",
+      "value": "إغلاق"
+    },
+    {
+      "name": "os_guess_rock",
+      "value": "حجر"
+    },
+    {
+      "name": "os_guess_scissors",
+      "value": "مقص"
+    },
+    {
+      "name": "os_guess_paper",
+      "value": "ورقة"
+    },
+    {
+      "name": "os_notice_you",
+      "value": "أنت"
+    },
+    {
+      "name": "os_notice_member",
+      "value": "أحد الأعضاء"
+    },
+    {
+      "name": "os_notice_message",
+      "value": "إشعار النظام"
+    },
+    {
+      "name": "os_notice_group_updated",
+      "value": "قام %1$s بتحديث إعدادات المجموعة"
+    },
+    {
+      "name": "os_notice_invited",
+      "value": "دعا %1$s العضو %2$s إلى المجموعة"
+    },
+    {
+      "name": "os_notice_removed",
+      "value": "تمت إزالة %1$s من المجموعة"
+    },
+    {
+      "name": "os_notice_left",
+      "value": "غادر %1$s المجموعة"
+    },
+    {
+      "name": "os_notice_disbanded",
+      "value": "قام %1$s بحل المجموعة"
+    },
+    {
+      "name": "os_notice_transferred",
+      "value": "نقل %1$s ملكية المجموعة إلى %2$s"
+    },
+    {
+      "name": "os_notice_joined",
+      "value": "انضم %1$s إلى المجموعة"
+    },
+    {
+      "name": "os_notice_admin_added",
+      "value": "تم تعيين %1$s مشرفين"
+    },
+    {
+      "name": "os_notice_admin_removed",
+      "value": "تم إلغاء صلاحية الإشراف عن %1$s"
+    },
+    {
+      "name": "os_notice_member_muted",
+      "value": "تم كتم %1$s"
+    },
+    {
+      "name": "os_notice_member_unmuted",
+      "value": "تم إلغاء كتم %1$s"
+    },
+    {
+      "name": "os_notice_member_updated",
+      "value": "تم تحديث صلاحيات المراسلة للعضو %1$s"
+    },
+    {
+      "name": "os_notice_group_name",
+      "value": "غيّر %1$s اسم المجموعة إلى %2$s"
+    },
+    {
+      "name": "os_notice_announcement",
+      "value": "حدّث %1$s إعلان المجموعة"
+    },
+    {
+      "name": "os_notice_intro",
+      "value": "حدّث %1$s وصف المجموعة"
+    },
+    {
+      "name": "os_notice_avatar",
+      "value": "غيّر %1$s صورة المجموعة"
+    },
+    {
+      "name": "os_notice_invite_all",
+      "value": "سمح %1$s لجميع الأعضاء بدعوة أعضاء جدد"
+    },
+    {
+      "name": "os_notice_invite_admin",
+      "value": "حصر %1$s دعوة الأعضاء بالمشرفين"
+    },
+    {
+      "name": "os_notice_edit_all",
+      "value": "سمح %1$s لجميع الأعضاء بتعديل معلومات المجموعة"
+    },
+    {
+      "name": "os_notice_edit_admin",
+      "value": "حصر %1$s تعديل معلومات المجموعة بالمشرفين"
+    },
+    {
+      "name": "os_notice_mute_all",
+      "value": "تم كتم أعضاء المجموعة"
+    },
+    {
+      "name": "os_notice_unmute_all",
+      "value": "تم إلغاء كتم أعضاء المجموعة"
+    },
+    {
+      "name": "os_notice_consent_on",
+      "value": "فعّل %1$s تأكيد دعوات الانضمام"
+    },
+    {
+      "name": "os_notice_consent_off",
+      "value": "ألغى %1$s تأكيد دعوات الانضمام"
+    },
+    {
+      "name": "os_notice_approval_off",
+      "value": "سمح %1$s بالانضمام دون موافقة"
+    },
+    {
+      "name": "os_notice_approval_on",
+      "value": "فعّل %1$s الموافقة على طلبات الانضمام"
+    },
+    {
+      "name": "os_notice_at_all",
+      "value": "سمح %1$s لجميع الأعضاء بالإشارة إلى الجميع"
+    },
+    {
+      "name": "os_notice_at_admin",
+      "value": "حصر %1$s الإشارة إلى الجميع بالمشرفين"
+    },
+    {
+      "name": "os_notice_pinned",
+      "value": "ثبّت %1$s رسالة"
+    },
+    {
+      "name": "os_notice_unpinned",
+      "value": "ألغى %1$s تثبيت رسالة"
+    },
+    {
+      "name": "os_notice_pin_all",
+      "value": "سمح %1$s لجميع الأعضاء بتثبيت الرسائل"
+    },
+    {
+      "name": "os_notice_pin_admin",
+      "value": "حصر %1$s تثبيت الرسائل بالمشرفين"
+    },
+    {
+      "name": "os_search_user",
+      "value": "البحث عن مستخدم"
+    },
+    {
+      "name": "os_no_group_found",
+      "value": "لم يتم العثور على مجموعة مطابقة"
+    },
+    {
+      "name": "os_clear_search",
+      "value": "مسح البحث"
+    },
+    {
+      "name": "os_leave_discussion",
+      "value": "مغادرة مجموعة النقاش"
+    },
+    {
+      "name": "os_leave_discussion_confirm",
+      "value": "هل تريد مغادرة مجموعة النقاش هذه؟"
+    },
+    {
+      "name": "os_clear_verification",
+      "value": "مسح"
+    },
+    {
+      "name": "os_clear_verification_confirm",
+      "value": "هل تريد مسح رسائل التحقق في علامة التبويب هذه؟"
+    },
+    {
+      "name": "os_select_contacts",
+      "value": "اختيار جهات الاتصال"
+    },
+    {
+      "name": "os_select_contacts_count",
+      "value": "اختيار جهات الاتصال (%s)"
+    },
+    {
+      "name": "os_add_contacts",
+      "value": "إضافة جهات اتصال"
+    },
+    {
+      "name": "os_msg_pinned_message",
+      "value": "رسالة معلَّمة"
+    },
+    {
+      "name": "os_msg_pinned_by",
+      "value": "وضع %s علامة عليها"
+    },
+    {
+      "name": "os_msg_unpin",
+      "value": "إزالة العلامة"
+    },
+    {
+      "name": "os_msg_pin_unavailable",
+      "value": "الرسالة غير متاحة"
+    },
+    {
+      "name": "os_msg_forward_note",
+      "value": "اكتب رسالة"
+    },
+    {
+      "name": "os_msg_tool_call",
+      "value": "مكالمة"
+    },
+    {
+      "name": "os_team_mark",
+      "value": "الرسائل المعلَّمة"
+    },
+    {
+      "name": "os_chat_settings",
+      "value": "إعدادات المحادثة"
+    },
+    {
+      "name": "os_msg_pinned_messages",
+      "value": "العلامة"
+    },
+    {
+      "name": "os_msg_no_pins",
+      "value": "لا توجد رسائل معلَّمة"
+    },
+    {
+      "name": "os_msg_view_in_chat",
+      "value": "عرض في المحادثة"
+    },
+    {
+      "name": "os_msg_pinned_title",
+      "value": "العلامة"
+    },
+    {
+      "name": "os_refresh",
+      "value": "تحديث"
+    },
+    {
+      "name": "os_group_exit_notice",
+      "value": "تمت إزالتك من المجموعة أو تم حلّ المجموعة."
+    },
+    {
+      "name": "os_delete_chat_title",
+      "value": "حذف المحادثة"
+    },
+    {
+      "name": "os_delete_chat_message",
+      "value": "هل أنت متأكد من حذف المحادثة مع %s؟"
+    },
+    {
+      "name": "os_search_people",
+      "value": "البحث عن أشخاص"
+    },
+    {
+      "name": "os_search_result_id",
+      "value": "المعرّف: %s"
+    },
+    {
+      "name": "os_search_result_group_id",
+      "value": "معرّف المجموعة: %s"
+    },
+    {
+      "name": "os_request",
+      "value": "طلب"
+    },
+    {
+      "name": "os_contact_entry_new_label",
+      "value": "إضافة جهة اتصال"
+    },
+    {
+      "name": "os_contact_entry_group_label",
+      "value": "مجموعاتي"
+    },
+    {
+      "name": "os_contact_entry_blocked_label",
+      "value": "المحظورون"
+    },
+    {
+      "name": "os_contact_entry_verification_label",
+      "value": "رسائل التحقق"
+    },
+    {
+      "name": "os_profile_basic_information",
+      "value": "المعلومات الأساسية"
+    },
+    {
+      "name": "os_profile_more_action",
+      "value": "إجراءات أخرى"
+    },
+    {
+      "name": "os_profile_pinned_messages",
+      "value": "العلامة"
+    },
+    {
+      "name": "os_join_group_request",
+      "value": "طلب الانضمام إلى المجموعة"
+    },
+    {
+      "name": "os_group_owner",
+      "value": "مالك المجموعة"
+    },
+    {
+      "name": "os_profile_block_person",
+      "value": "هل تريد حظر %s؟"
+    },
+    {
+      "name": "os_mobile",
+      "value": "الهاتف المحمول"
+    },
+    {
+      "name": "os_copied",
+      "value": "تم النسخ"
+    },
+    {
+      "name": "os_msg_forwarded",
+      "value": "تمت إعادة التوجيه"
+    },
+    {
+      "name": "os_msg_favorited",
+      "value": "تمت الإضافة إلى المفضلة"
+    },
+    {
+      "name": "os_forward_friends",
+      "value": "الأصدقاء"
+    },
+    {
+      "name": "os_mentioned_you",
+      "value": "تمت الإشارة إليك"
+    },
+    {
+      "name": "os_profile_pinned_count",
+      "value": "%1$s معلَّمة"
+    },
+    {
+      "name": "os_notify_system_settings",
+      "value": "إعدادات إشعارات النظام"
+    },
+    {
+      "name": "os_video_play",
+      "value": "تشغيل"
+    },
+    {
+      "name": "os_video_pause",
+      "value": "إيقاف مؤقت"
+    },
+    {
+      "name": "os_msg_sending",
+      "value": "جارٍ الإرسال"
+    },
+    {
+      "name": "os_conversation_notification",
+      "value": "رسالة إشعار"
+    },
+    {
+      "name": "os_conversation_tip",
+      "value": "رسالة تنبيه"
+    },
+    {
+      "name": "os_group_owner_role",
+      "value": "مالك المجموعة"
+    },
+    {
+      "name": "os_group_admin_role",
+      "value": "مشرف"
+    },
+    {
+      "name": "os_team_add_member_count",
+      "value": "إضافة أعضاء %s"
+    },
+    {
+      "name": "os_create_group_chat",
+      "value": "إنشاء محادثة جماعية"
+    },
+    {
+      "name": "os_create_selected_members",
+      "value": "الأعضاء المحددون %s"
+    },
+    {
+      "name": "os_create_group_name_optional",
+      "value": "اسم المجموعة (اختياري)"
+    },
+    {
+      "name": "os_create_members_count",
+      "value": "الأعضاء %s"
+    }
+  ]
+}

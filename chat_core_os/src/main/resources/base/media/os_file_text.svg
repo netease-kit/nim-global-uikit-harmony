@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="16.0 1196.5 36 36" fill="none"><defs><clipPath id="doc"><path d="M23.2002 1199.65C23.2002 1197.91 24.612 1196.5 26.3535 1196.5H43.5914C48.2355 1196.5 52.0002 1200.26 52.0002 1204.91V1229.35C52.0002 1231.09 50.5884 1232.5 48.8469 1232.5H31.609C26.9649 1232.5 23.2002 1228.74 23.2002 1224.09V1199.65Z" /></clipPath></defs><g clip-path="url(#doc)"><rect x="15" y="1191.5" width="44" height="13" fill="#8483E3" />
+<rect x="15" y="1204.5" width="44" height="10" fill="#5C5AD0" />
+<rect x="15" y="1214.5" width="44" height="10" fill="#3D3AD0" />
+<rect x="15" y="1224.5" width="44" height="9" fill="#211ED8" />
+</g><rect x="16" y="1206.5" width="20" height="20" rx="6" fill="#221FD8" fill-opacity="0.7" shape-rendering="crispEdges" />
+<path d="M24.6712 1221.38V1214.09H22.2646V1212.74H28.8796V1214.09H26.4478V1221.38H24.6712Z" fill="white" />
+</svg>

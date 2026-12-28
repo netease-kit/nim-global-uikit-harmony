@@ -1,0 +1,15 @@
+{
+  "plural": [
+    {
+      "name": "os_member_count",
+      "value": [
+        { "quantity": "zero", "value": "لا أعضاء" },
+        { "quantity": "one", "value": "عضو واحد" },
+        { "quantity": "two", "value": "عضوان" },
+        { "quantity": "few", "value": "%d أعضاء" },
+        { "quantity": "many", "value": "%d عضوًا" },
+        { "quantity": "other", "value": "%d عضو" }
+      ]
+    }
+  ]
+}

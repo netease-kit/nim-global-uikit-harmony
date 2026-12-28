@@ -1,0 +1,59 @@
+{
+  "routerMap": [
+    {
+      "name": "OsChat",
+      "pageSourceFile": "src/main/ets/pages/ChatPage.ets",
+      "buildFunction": "ChatPageBuilder"
+    },
+    {
+      "name": "OsMessageSearch",
+      "pageSourceFile": "src/main/ets/pages/MessageSearchPage.ets",
+      "buildFunction": "MessageSearchPageBuilder"
+    },
+    {
+      "name": "OsReadReceipts",
+      "pageSourceFile": "src/main/ets/pages/ReadReceiptsPage.ets",
+      "buildFunction": "ReadReceiptsPageBuilder"
+    },
+    {
+      "name": "OsMergeDetail",
+      "pageSourceFile": "src/main/ets/pages/MergeDetailPage.ets",
+      "buildFunction": "MergeDetailPageBuilder"
+    },
+    {
+      "name": "OsSharedMedia",
+      "pageSourceFile": "src/main/ets/pages/SharedMediaPage.ets",
+      "buildFunction": "SharedMediaPageBuilder"
+    },
+    {
+      "name": "OsSharedFiles",
+      "pageSourceFile": "src/main/ets/pages/SharedFilesPage.ets",
+      "buildFunction": "SharedFilesPageBuilder"
+    },
+    {
+      "name": "OsMediaPreview",
+      "pageSourceFile": "src/main/ets/pages/MediaPreviewPage.ets",
+      "buildFunction": "MediaPreviewPageBuilder"
+    },
+    {
+      "name": "OsForwardSelect",
+      "pageSourceFile": "src/main/ets/pages/ForwardSelectPage.ets",
+      "buildFunction": "ForwardSelectPageBuilder"
+    },
+    {
+      "name": "OsSavedItems",
+      "pageSourceFile": "src/main/ets/pages/SavedItemsPage.ets",
+      "buildFunction": "SavedItemsPageBuilder"
+    },
+    {
+      "name": "OsMessagePins",
+      "pageSourceFile": "src/main/ets/pages/MessagePinsPage.ets",
+      "buildFunction": "MessagePinsPageBuilder"
+    },
+    {
+      "name": "OsMessageText",
+      "pageSourceFile": "src/main/ets/pages/MessageTextPage.ets",
+      "buildFunction": "MessageTextPageBuilder"
+    }
+  ]
+}
